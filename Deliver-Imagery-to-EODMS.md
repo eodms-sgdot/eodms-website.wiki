@@ -1,6 +1,6 @@
 ### Overview
 
-The procedure is aimed at vendors or partner agencies who wish to deliver EO imagery to EODMS for cataloging, archival, and access.
+The procedure is aimed at vendors or partner agencies who wish to deliver EO imagery to EODMS for cataloging, archival, and access. One of SFTp or S3 delivery is supported.
 
 ### SFTP Procedure
 
