@@ -1,5 +1,11 @@
 # NMSO4️⃣EO
 
+The NMSO4EO is a buy-once, use-many model to prevent duplicate procurement of commercial satellite imagery across the Government of Canada. All departments are encouraged to buy satellite imagery through the [NMSO](https://buyandsell.gc.ca/procurement-data/search/site/satellite%20imagery?solrsort=ds_changed%20desc&f%5B0%5D=sm_facet_location%3ACA) after which imagery (callup 💿 or subscription 🎫) is delivered to EODMS to be re-used by the whole of government. The 2023 renewal of the NMSO4EO appoints **indigenous peoples** as automatic recipients of all EO data acquired. 
+
+GC employees or indigenous peoples interested in accessing commercial imagery can self-register for an EODMS account, select an organization type of "Government of Canada" or "Indigenous Peoples of Canada" as appropriate, and then email your username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). GC employees should cc your [NMSO point of contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso) (if available).
+
+Data is acquired at a license class appropriate for the sharing required at the time.
+
 |Provider|Expiry|Offer|Products|Satellites|Notes|
 | -------|------|-----|--------|----------|-----|
 |SI Imaging Services|2024-04-30|[Agreement](https://buyandsell.gc.ca/cds-priv/public/UNSPSC1/2023/08/22/feca1febf1ceeb12059db254a79f0e78/billingual_nmso_cw2294642_e60pi-22satl006pi_si-imaging_-_commercial_satellite_imagery_-_coun_1_1.pdf) [Public](https://buyandsell.gc.ca/procurement-data/standing-offers-and-supply-arrangements/CW2292348-ACM-168064629) [Pricing](https://buyandsell.gc.ca/cds-priv/public/UNSPSC1/2023/08/22/bd43be668e15efa0249efbaa529b23f7/annex_a_-_offeror_price_list_annexe_a_-_prix_de_loffrant_apr252023.pdf)|Optical|Kompsat|.|
