@@ -2,9 +2,7 @@
 
 The NMSO4EO is a buy-once, use-many model to prevent duplicate procurement of commercial satellite imagery across the Government of Canada. All departments are encouraged to buy satellite imagery through the [NMSO](https://buyandsell.gc.ca/procurement-data/search/site/satellite%20imagery?solrsort=ds_changed%20desc&f%5B0%5D=sm_facet_location%3ACA) after which imagery (callup 💿 or subscription 🎫) is delivered to EODMS to be re-used by the whole of government. The 2023 renewal of the NMSO4EO appoints **indigenous peoples** as automatic recipients of all EO data acquired. 
 
-Federal employees and/or indigenous peoples interested in accessing imagery already purchased can register for an EODMS account, select an organization type of "Government of Canada" or "Indigenous Peoples of Canada" as appropriate, and email your username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). GC employees should copy your [point of contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
-
-Data is acquired at a license class appropriate for the sharing required at the time.
+# Providers
 
 |Provider|Expiry|Offer|Products|Satellites|Notes|
 | -------|------|-----|--------|----------|-----|
@@ -19,3 +17,20 @@ Data is acquired at a license class appropriate for the sharing required at the 
 |<img title="Satellogic" src="https://satellogic.com/wp-content/uploads/2021/07/Satellogic_Logo_PNG_Horizontal_1_Positivo.png" width="200">|2024-03-31|[Agreement](https://sosa.canadabuys.canada.ca/CW2292348-ACM186895567) [Pricing](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/03/05/b33c578ee9e9dcd93c446a082b3a4003/annex_a-_offeror_s_price_list_annexe_a_liste_de_prix_de_loffrant_-_mc_jan_16_2023-final.xlsx) [Public](https://buyandsell.gc.ca/procurement-data/standing-offers-and-supply-arrangements/CW2292348-ACM-186895567)|Multi-spectral|Nusat|[sample](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/nrcan/nusat/nusat/)|
 |<img title="Wyvern Space" src="https://wyvern.space/wp-content/uploads/2023/07/White-tagline.png" width="200">|2025-02-28|[Agreement](https://sosa.canadabuys.canada.ca/CW2292348-ACM157726209-1) [Pricing](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/03/18/82c5b014c61ad9818f0d0ed7e63bc983/section_ii_financial_offer_-_annex_a_-_offeror_price_list.xlsx)|Hyperspectral|Dragonette|
 |<img title="Airbus" src="https://intelligence.airbus.com/_next/static/media/logo-white.fe97b2d9.svg" width="200">|2025-04-30|[Agreement](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/05/27/3021b10fb8827094008a96e9a7f06d11/billingual_nmso_cw2292354_e60pi-22satl-011_airbus_-_commercial_satellite_imagery_fullyexecuted.pdf) [Pricing](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/05/27/c67e7d6cd53ba7b8ece9ce1361587ed3/annex_a_-_airbus_price_list_nmso_final_2024may23.xlsx)|Optical|Pléiades Neo Constellation Pléiades Constellation TSX-1 satellite TDX-1 satellite PAZ satellite|
+
+# Access
+
+Federal employees and/or indigenous peoples interested in accessing imagery already purchased can register for an EODMS account, select an organization type of "Government of Canada" or "Indigenous Peoples of Canada" as appropriate, and email your username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). GC employees should copy your [point of contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
+
+# Sharing
+
+Data is acquired at a license class appropriate for the sharing required at the time.
+
+| LICENSE  CLASS   |                                                          INCLUDED ENTITIES                                                            |
+|------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| 0                | Canadian Government Departments, Agencies, Crown Corporations and Indigenous  Peoples.                                                |
+| 1                | Class 0 + Canadian Provinces, Territories, Municipalities.                                                                            |
+| 2                | Class 0 + Canadian academia (not for profit) e.g., university, college, institute.                                                    |
+| 3                | The Five Eyes (FVEY) intelligence alliance comprising Australia, New Zealand, the  United Kingdom, the United States and Canada       |
+| 4                | Class 3 + broad Canadian allied sharing e.g., NATO Military Partners and NATO  Partnership for Peace, Ukraine unrest support, etc.    |
+| 5                | Public e.g., international crisis, citizen science initiatives, etc.                                                                  |
