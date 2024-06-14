@@ -63,8 +63,6 @@ For advanced and specific details about the different methods and processing opt
 
 # Training Sessions
 
-# Formations
-
 - [20210519_SAR_Toolbox_InSAR_Details.pdf](https://github.com/eodms-sgdot/eodms-website/files/15179661/20210519_SAR_Toolbox_InSAR_Details.pdf)
 - [20210512_-_SAR_Toolbox_-Session_Francais.pdf](https://github.com/eodms-sgdot/eodms-website/files/15179662/20210512_-_SAR_Toolbox_-Session_Francais.pdf)
 - [20210505_-_SAR_Toolbox_Webinar.pdf](https://github.com/eodms-sgdot/eodms-website/files/15179664/20210505_-_SAR_Toolbox_Webinar.pdf)
