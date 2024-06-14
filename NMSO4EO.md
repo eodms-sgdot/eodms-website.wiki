@@ -20,7 +20,7 @@ The NMSO4EO is a buy-once, use-many model to prevent duplicate procurement of co
 
 # Access
 
-Federal employees and/or indigenous peoples interested in accessing imagery already purchased can register for an EODMS account, select an organization type of "Government of Canada" or "Indigenous Peoples of Canada" as appropriate, and email your username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). GC employees should copy your [point of contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
+Federal employees and indigenous peoples interested in accessing imagery **already purchased** can register for an EODMS account, select "Government of Canada" or "Indigenous Peoples of Canada", and email your username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Federal employees should copy the [department contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
 
 # Sharing
 
