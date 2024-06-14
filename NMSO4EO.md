@@ -2,7 +2,7 @@
 
 The NMSO4EO is a buy-once, use-many model to prevent duplicate procurement of commercial satellite imagery across the Government of Canada. All departments are encouraged to buy satellite imagery through the [NMSO](https://buyandsell.gc.ca/procurement-data/search/site/satellite%20imagery?solrsort=ds_changed%20desc&f%5B0%5D=sm_facet_location%3ACA) after which imagery (callup 💿 or subscription 🎫) is delivered to EODMS to be re-used by the whole of government. The 2023 renewal of the NMSO4EO appoints **indigenous peoples** as automatic recipients of all EO data acquired. 
 
-Federal employees and/or indigenous peoples interested in accessing commercial imagery can register for an EODMS account, select an organization type of "Government of Canada" or "Indigenous Peoples of Canada" as appropriate, and email your username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). GC employees should copy your [point of contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
+Federal employees and/or indigenous peoples interested in accessing imagery already purchased can register for an EODMS account, select an organization type of "Government of Canada" or "Indigenous Peoples of Canada" as appropriate, and email your username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). GC employees should copy your [point of contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
 
 Data is acquired at a license class appropriate for the sharing required at the time.
 
