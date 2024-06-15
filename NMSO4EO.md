@@ -1,6 +1,6 @@
 # NMSO4️⃣EO
 
-The NMSO4EO is a collection of supply arrangements to provide commercial satellite imagery to the Government of Canada. All departments are encouraged to buy satellite imagery through the [NMSO](https://buyandsell.gc.ca/procurement-data/search/site/satellite%20imagery?solrsort=ds_changed%20desc&f%5B0%5D=sm_facet_location%3ACA) after which imagery (callup 💿 or subscription 🎫) is delivered to EODMS to be re-used by the whole of government. The 2023 renewal of the NMSO4EO appoints **Indigenous peoples** as automatic recipients of all EO data acquired. 
+The NMSO4EO is a diverse collection of supply arrangements to provide commercial Earth observation imagery to the Government of Canada. All departments are encouraged to select this vehicle for all imagery procurement. Call-up imagery is first delivered to EODMS and then picked up by the end user. All arrangements were renewed in 2023, bringing new variety including image subscriptions, streaming web services, as well as the addition of **Indigenous peoples** to the base license class. 
 
 # Providers
 
