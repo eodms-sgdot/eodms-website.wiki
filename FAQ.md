@@ -186,7 +186,7 @@ A failed email notification for an order is often for the following reasons:
 
 1. To verify the order failed reason, simply click on the Order Status link on the homepage and then on the order name. Use the Contact Us page if you still require help.
 
-# I am trying to order RADARSAT images, but when I click the order checkbox I am presented with Order Desk information
+## I am trying to order RADARSAT images, but when I click the order checkbox I am presented with Order Desk information
 
 This message is presented to users who are not logged in as well as for RAW collections (e.g. *RADARSAT-1 Raw Catalog*, *RADARSAT-2 Raw Catalog*). You should instead login (or register for an account) and once logged in, re-do your search by selecting the "RADARSAT-1 Open Data Products [Online]" or the "RADARSAT-2 Products [Online]" collection.
 
