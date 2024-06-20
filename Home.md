@@ -50,7 +50,7 @@ Avec sa vaste masse continentale et le plus long littoral du monde, le Canada s'
 
 # Histoire
 
-RNCan gère ses archives de données de stations satellitaires au sol, en partenariat avec le secteur privé, depuis 1972. Des investissements récents ont été réalisés par [Budget 2012 (terminé)](https://budget.canada.ca/2012/plan/chap3-1-fra.html#a49) qui a livré quatre (4) nouvelles antennes de 13 mètres ainsi que l'EODMS, et [Budget 2021 (actif)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) qui vise à ajouter plus de capacité d'antenne et à rationaliser les services de données à l'aide de [Normes numériques](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/normes-numeriques-gouvernement-canada.html) par ex. OGC et publiez davantage de données prêtes à être analysées.
+RNCan gère ses archives de données de stations satellitaires au sol, en partenariat avec le secteur privé, depuis 1972. Des investissements récents ont été réalisés par [Budget 2012 (terminé)](https://budget.canada.ca/2012/plan/chap3-1-fra.html#a49) qui a livré quatre (4) nouvelles antennes de 13 mètres ainsi que l'EODMS, et [Budget 2021 (actif)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) qui vise à ajouter plus de capacité d'antenne et à rationaliser les services de données à l'aide de [Normes relatives au numérique](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/normes-numeriques-gouvernement-canada.html) par ex. OGC et publiez davantage de données prêtes à être analysées.
 
 # Service
 
