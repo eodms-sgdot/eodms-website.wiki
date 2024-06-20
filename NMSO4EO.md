@@ -18,6 +18,10 @@ The NMSO4EO is a diverse collection of supply arrangements to provide commercial
 |<img title="Wyvern Space" src="https://wyvern.space/wp-content/uploads/2023/07/White-tagline.png" width="200">|2025-02-28|[Agreement](https://sosa.canadabuys.canada.ca/CW2292348-ACM157726209-1) [Pricing](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/03/18/82c5b014c61ad9818f0d0ed7e63bc983/section_ii_financial_offer_-_annex_a_-_offeror_price_list.xlsx)|Hyperspectral|Dragonette|
 |<img title="Airbus" src="https://intelligence.airbus.com/_next/static/media/logo-white.fe97b2d9.svg" width="200">|2025-04-30|[Agreement](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/05/27/3021b10fb8827094008a96e9a7f06d11/billingual_nmso_cw2292354_e60pi-22satl-011_airbus_-_commercial_satellite_imagery_fullyexecuted.pdf) [Pricing](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/05/27/c67e7d6cd53ba7b8ece9ce1361587ed3/annex_a_-_airbus_price_list_nmso_final_2024may23.xlsx)|Optical|Pléiades Neo Constellation, Pléiades Constellation, TSX-1 satellite, TDX-1 satellite, PAZ satellite|
 
+> [!NOTE]
+> [Provider procedure to delivery imagery to the Government of Canada](https://github.com/eodms-sgdot/eodms-website/wiki/Deliver-Imagery-to-EODMS)
+
+
 # Access
 
 Imagery already purchased is available for free download to all Federal employees and Indigenous peoples. Users can register on EODMS, select "Government of Canada" or "Indigenous Peoples of Canada" in their profile, and email their username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Federal employees should copy the [department contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
@@ -26,7 +30,7 @@ Imagery already purchased is available for free download to all Federal employee
 
 Data is acquired at a license class appropriate for the sharing required at the time.
 
-| LICENSE  CLASS   |                                                          INCLUDED ENTITIES                                                            |
+| License Class   |                                                          Included Entities                                                            |
 |------------------|---------------------------------------------------------------------------------------------------------------------------------------|
 | 0                | Canadian Government Departments, Agencies, Crown Corporations and Indigenous Peoples.                                                |
 | 1                | Class 0 + Canadian Provinces, Territories, Municipalities.                                                                            |
