@@ -26,7 +26,7 @@ Provider side:
 
 # Delivery Procedure
 
-1. Each provider account is provisioned by EODMS to have restricted write access to their provider directory, `s3://eodms-dds-prod/FTPROOT/nmso/<provider>/` or `s3://eodms-dds-prod/FTPROOT/nmso/<provider>/`.
+1. Each provider account is provisioned by EODMS to have restricted write access to their provider directory, `s3://eodms-dds-prod/FTPROOT/nmso/<provider>/` or `sftp://sirs-sris.nrcan-rncan.gc.ca/FTPROOT/nmso/<provider>/`, depending on procedure followed above.
 2. Inside the provider directory, the `<recipient_gc-department>/<satellite>/<sensor>/` directory convention must be used. For example, if the provider digital globe wishes to deliver WorldView-3 products to the Government of Canada's Department of Natural Resources Canada, then products should be copied to `s3://eodms-dds-prod/FTPROOT/nmso/dglobe/nrcan/w2/w2`, where `nrcan` abbreviation can be found from https://www.canada.ca/en/government/dept.html. The `w2` satellite/sensor abbreviation is agreed upon between EODMS and the provider ahead of time.
 
 If a provider has any questions on these procedures, please do not hesitate to email [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca)
