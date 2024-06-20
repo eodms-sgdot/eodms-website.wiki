@@ -21,10 +21,11 @@ The NMSO4EO is a diverse collection of supply arrangements to provide commercial
 > [!NOTE]
 > [Provider procedure to delivery imagery to the Government of Canada](https://github.com/eodms-sgdot/eodms-website/wiki/Deliver-Imagery-to-EODMS)
 
-
 # Access
 
-Imagery already purchased is available for free download to all Federal employees and Indigenous peoples. Users can register on EODMS, select "Government of Canada" or "Indigenous Peoples of Canada" in their profile, and email their username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Federal employees should copy the [department contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso)
+Imagery already purchased is available for free download to all Federal employees and Indigenous peoples. Users can register on EODMS, select "Government of Canada" or "Indigenous Peoples of Canada" in their profile, and email their username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Federal employees should copy the [department contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso).
+
+For Government of Canada employees who have received a delivery notification from a provider, imagery can be retrieved from [https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), by navigating to the appropriate department folder.
 
 # Sharing
 
@@ -35,6 +36,6 @@ Data is acquired at a license class appropriate for the sharing required at the 
 | 0                | Canadian Government Departments, Agencies, Crown Corporations and Indigenous Peoples.                                                |
 | 1                | Class 0 + Canadian Provinces, Territories, Municipalities.                                                                            |
 | 2                | Class 0 + Canadian academia (not for profit) e.g., university, college, institute.                                                    |
-| 3                | The Five Eyes (FVEY) intelligence alliance comprising Australia, New Zealand, the  United Kingdom, the United States and Canada       |
+| 3                | The Five Eyes (FVEY) intelligence alliance comprising Australia, New Zealand, the United Kingdom, the United States and Canada       |
 | 4                | Class 3 + broad Canadian allied sharing e.g., NATO Military Partners and NATO Partnership for Peace, Ukraine unrest support, etc.    |
 | 5                | Public e.g., international crisis, citizen science initiatives, etc.                                                                  |
