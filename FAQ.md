@@ -40,7 +40,7 @@ To add your own base map:
 
 ## How do I narrow my search by time, data, and data options?
 
-Search criteria are arranged in expandable sections for Dates, Data Options, and Area of Interest. Expand each section to specify additional criteria beyond the defaults.
+Search criteria are arranged in expandable sections for **Dates**, **Data Options**, and **Area of Interest**. Expand each section to specify additional criteria beyond the defaults.
 
 ![image](https://github.com/eodms-sgdot/eodms-website/assets/103065262/9d38307f-fbef-4266-96cd-649cecbf6b57)
 
@@ -51,62 +51,51 @@ To find a particular air photo:
 2. Under "Select Data", select one of the collections under "Aerial Photo" e.g. NAPL or Canada Lands.
 1. Under "Data Options" enter your Roll Number (e.g. A24565) and/or Photo Number. You can also use wildcards such as "%" and "_". For example, %15 will find "0015", "0115", etc. Using "01_9" will find "0109", "0119", and so on.
 
-Eodms-napl-search-data-options-wildcard.png
+## How do I search for data over an area of interest?
 
-    Finally click on "5. Submit Search", then click the "Search Button" EODMS-FAQ-NAPL-Data.png
+To find data near a desired area (e.g. a National Air Photo Library (NAPL) over Barry's Bay, ON, CA) simply
 
-How do I search for data near a given city or area of interest?
+1. Click "Select an Area of Interest" 
+2. OPTION 1: Select the "Draw an Area" option
+ - Select a pink shape option e.g. the Rectangle.
+ - On the map, and draw a shape around the area of interest.
+3. OPTION 2: Use the "Enter Coordinates" option and enter a latitude and longitude and click "Draw"
+    Observe an "X" over the coordinates you entered
 
-To find data near a desired area e.g. a National Air Photo Library (NAPL) over Barry's Bay, ON, CA" simply
+## I did a search for data and I am not seeing any results?
 
-    From the Start Page, start a new search by clicking, the "Search for Earth Observation Data and Aerial Photographs" link
-    Next, click on the "1. Select an Area of Interest" Search Criteria grouping (grey header #1)
-    OPTION 1: Select the "Draw an Area" option
-        Select a pink shape option e.g. the Rectangle.
-        Next, go to the map on the right, and draw a shape around the area of interest.
-    OPTION 2: You can also use the "Enter Coordinates" option and enter a latitude and longitude and click "Draw"
-    Notice how you area is reflected on the map in pink.
-    Finally click the last Search criteria grouping "5. Submit Search", then click the "Search Button"
+The first thing to check is your search dates. If you are looking NAPL imagery (which dates back to 1920) you should select either "Any Time" or specify a specific Start and End Date.
 
-EODMS-FAQ-AOI.png
-I did a search for data and I am not seeing any results?
+## How do I narrow my search to return aerial photos with a preview (i.e. thumbnail)?
 
-The first thing to check is your search dates. If you are looking NAPL imagery (which dates back to 1920) you should select either "Any Time" or specify a specific Start and End Date
+All air photos which have been digitized, have a preview available to show. 
 
-EODMS-FAQ-Dates.png
-How do I narrow my search to return aerial photos with a preview (i.e. thumbnail)?
+1. Click "Data Options" and select “true” from “Preview Available” dropdown. 
+2. Once your results are showing you can preview the image by following How can I preview an image? article.
 
-To narrow your search to aerial photos with a preview (i.e. thumbnail):
-
-    From the Start Page, start a new search by clicking, "Search”
-    Next, click on the "3. Select Data" section and select “National Air Photo Library”
-    Next, click on the "4. Select Data Options" section and select “true” from “Preview Available” dropdown. Napl-preview-search.png
-    Once your results are showing you can preview the image by following How can I preview an image? article.
-
-Can I change the map to a Polar Stereographic Projection?
+## Can I change the map to a Polar Stereographic Projection?
 
 RCM EODMS users can select a base map that has the option of changing the projection:
 
-    Choose “Map Options” in the upper left corner of the reference map
-    Choose “Select Base Map”
-    Select the “Canadian Base Map” and close the window
-    Select “Map Options”
-    Select “Change Projection”
-    Choose one of the PS projections (EPSG:10403 is recommended)
+1. Choose “Map Options” in the upper left corner of the reference map
+2. Choose “Select Base Map”
+3. Select the “Canadian Base Map” and close the window
+4. Select “Map Options”
+5. Select “Change Projection”
+6. Choose EPSG:10403
 
-Working with Results
-The Result screen's map view displays too many image footprints to make sense of
+# Results
+
+## The Result screen's map view displays too many image footprints to make sense of
 EODMS-FAQ-TooManyThumbnails.png
 
-Answer
+Once results are displayed, you can hide result thumbnails using the "View only selected footprints" menu option in the top left of the results screen.
 
-You can hide result thumbnails using the "View only selected footprints" menu option in the top left of the results screen.
-EODMS-FAQ-ShowSelectedFootprints.png
-There are so many columns, how do I hide some or show different ones?
+## There are so many columns, how do I hide some or show different ones?
 
-    Position your mouse in any column header until a blue down-arrow appears. Click it
-    Next click, Columns, which will open up the list of columns
-    Hide and Show different columns by checking and unchecking
+1. Position your mouse in any column header until a blue down-arrow appears. Click it
+2. Next click, Columns, which will open up the list of columns
+3. Hide and Show different columns by checking and unchecking
 
 EODMS-FAQ-Columns.png
 How do I see the details of an image (i.e. metadata)?
