@@ -212,7 +212,7 @@ Ordering times can vary. You can always followup on the status on your order by 
 
 When your order is ready, you will receive an email from EODMS with the subject "Available for Download". To download your data, click the https link in the email e.g. https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/carts/xxx-xxx-xxx-xxx-xxxx to open a browser and prompt you to enter your EODMS username and password
 
-# How do I bulk-download files without having to click one-by-one in my browser
+## How do I bulk-download files without having to click one-by-one in my browser
 
 The best option for bulk downloads is the https://github.com/eodms-sgdot/eodms-cli tool. 
 
