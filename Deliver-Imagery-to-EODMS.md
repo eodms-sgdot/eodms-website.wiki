@@ -16,7 +16,7 @@ Provider side:
 
 # SFTP Procedure
 
-1. Send your *public* SSH RSA key to [eodms-sgdot@nrcan-rncan.gc.ca and an operator will provision your SFTP account. 
+1. Send your *public* SSH RSA key to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca) and an operator will provision your SFTP account. 
 - If you do not already have a public/private key pair, you may generate one per, https://docs.aws.amazon.com/transfer/latest/userguide/key-management.html. 
 2. Once received, an operator will provision an SFTP account, and will reach out to perform a test connection. 
 - On Windows, we recommend using FileZilla 
