@@ -139,14 +139,12 @@ While the EODMS catalog contains over 3.5M aerial photo records, only a percenta
 
 1. Follow the steps to search for a particular NAPL photo above.
 2. Select your Media Type, File Format, Image Resolution, Level of Compression, check the "Select item(s)" checkbox and finally, click the "Update Cart" button. 
-> [NOTE]
+> [!NOTE]
 > If you would like a different Image Resolution than what is listed, you can specify later in another screen. 
 3. Review your cart and click "Submit Aerial Photo Order" 
-
-> [NOTE]
+> [!NOTE]
 > The Submit Aerial Photo Order" maybe hidden by the map. If so, you can use the horizontal scroll along bottom of your cart: 
 ![image](https://github.com/eodms-sgdot/eodms-website/assets/103065262/511f3cab-3ba7-48fe-843b-056080adaf77)
-
 > [!WARNING]
 > While pricing may show N/A, these images are not free and payment will be requested to you by the NAPL order desk separately, after you submit. For complete list of pricing you can visit: https://www.nrcan.gc.ca/earth-sciences/geomatics/satellite-imagery-air-photos/air-photos/photo-collection/9707
 
@@ -163,7 +161,9 @@ While the EODMS catalog contains over 3.5M aerial photo records, only a percenta
 3. Next, click the, "Select Options" button again, then click "Order", then "Add To Cart" 
 ![image](https://github.com/eodms-sgdot/eodms-website/assets/103065262/aa3513a5-cacb-4090-9292-6c9c9d1840a7)
 
-4. On the order options window, specify any order options. Note: These will be applied to all selected items
+4. On the order options window, specify any order options. 
+> [!NOTE]
+> These order options will be applied to all items
 5. Observe all the results from that page are loaded into a cart.
 6. You can add a maximum of 100 items in your cart.
 
