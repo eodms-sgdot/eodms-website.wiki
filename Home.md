@@ -50,21 +50,21 @@ Avec sa vaste masse continentale et le plus long littoral du monde, le Canada s'
 
 # Histoire
 
-RNCan gère ses archives de données de stations satellitaires au sol, en partenariat avec le secteur privé, depuis 1972. Des investissements récents ont été réalisés par [Budget 2012 (terminé)](https://budget.canada.ca/2012/plan/chap3-1-fra.html#a49) qui a livré quatre (4) nouvelles antennes de 13 mètres ainsi que l'EODMS, et [Budget 2021 (actif)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) qui vise à ajouter plus de capacité d'antenne et à rationaliser les services de données à l'aide de [Normes relatives au numérique](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/normes-numeriques-gouvernement-canada.html) par ex. OGC et publiez davantage de données prêtes à être analysées.
+RNCan gère ses archives de données de stations satellitaires au sol, en partenariat avec le secteur privé, depuis 1972. Des investissements récents ont été réalisés par le [Budget 2012 (terminé)](https://budget.canada.ca/2012/plan/chap3-1-fra.html#a49) qui a livré quatre (4) nouvelles antennes de 13 mètres ainsi que le SGDOT, ainsi que le [Budget 2021 (actif)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) qui vise à ajouter plus de capacité d'antenne et à améliorer les services de données à l'aide de [Normes relatives au numérique](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/normes-numeriques-gouvernement-canada.html) par ex. OGC et publier davantage de données prêtes à être analysées.
 
 # Service
 
 ## Publique
 
-- Missions de la Constellation RADARSAT (MCR) : Recherche et téléchargement de produits images.
- - Les données ouvertes sont affichées avec « Bien public = vrai » qui inclut tous les produits à une résolution de 16 mètres sur les terres internationales ainsi qu'à 100 mètres sur les océaniques.
+- Missions de la Constellation RADARSAT (MCR) : Recherche et téléchargement d'images.
+ - Les données ouvertes sont affichées avec « Bien public = vrai » ce qui inclut tous les produits avec une résolution de 16 mètres couvrant les terres internationales ainsi que les images de 100 mètres au-dessus des océans.
  - Les images en pleine résolution sont accessibles en [devenant un utilisateur approuvé](https://www.asc-csa.gc.ca/fra/satellites/radarsat/acces-aux-donnees/comment-devenir-utilisateur.asp)
 - [Miroir Sentinel en temps quasi réel du Canada](https://registry.opendata.aws/sentinel-products-ca-mirror/)
-- Recherche uniquement des acquisitions RADARSAT-1 et RADARSAT-2 de niveau 0, y compris les empreintes et l'aperçu.
+- Recherche uniquement des acquisitions RADARSAT-1 et RADARSAT-2 de niveau 0, y compris les empreintes et les aperçus.
 - Recherche et téléchargement des produits de données ouvertes RADARSAT-1, comprend un lien vers [les COG de niveau 1 sur AWS](https://registry.opendata.aws/radarsat-1/)
 - [Photothèque nationale de l'air (NAPL)](https://www.rncan.gc.ca/earth-sciences/geomatics/satellite-imagery-air-photos/9265) :
- - Recherche et soumission des ordres de paiement au bureau des ordres NAPL
- - Des photos gratuites et en plein air de [la région du Cercle de feu de l'Ontario, les régions de Tuktoyuktuk des Territoires du Nord-Ouest, ainsi que des photos des pensionnats autochtones peuvent être téléchargées gratuitement](https://www.youtube.com/watch?v=c5Ot2MthlI8).
+ - Recherche et soumission des ordres de paiement au bureau des commandes NAPL
+ - Des photos gratuites et ouvertes de [la région du Cercle de feu de l'Ontario, les régions de Tuktoyuktuk des Territoires du Nord-Ouest, ainsi que des photos des pensionnats autochtones peuvent être téléchargées gratuitement](https://www.youtube.com/watch?v=c5Ot2MthlI8).
 - [Photos aériennes des Terres du Canada]
 - [Cartes d'urgence des inondations et des débâcles de glace](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/EGS/) produites par le [Service géomatique d'urgence (EGS) pour le Centre des opérations du gouvernement à Sécurité publique Canada](https://www.rncan.gc.ca/science-and-data/science-and-research/natural-hazards/floods-river-ice-break/10660)
 - [Données du radiomètre avancé à très haute résolution (AVHRR)](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/avhrr/) de la NOAA livrées par Environnement Canada
@@ -75,4 +75,4 @@ RNCan gère ses archives de données de stations satellitaires au sol, en parten
 
 ## GC uniquement 🇨🇦
 
-- Produits d'images RADARSAT-2 et MCR commandés par le gouvernement du Canada. Envoyez le nom d'utilisateur EODMS à partir de votre adresse électronique du gouvernement du Canada à [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca)
+- Produits d'images RADARSAT-2 et MCR commandés par le gouvernement du Canada. Envoyez le nom d'utilisateur SGDOT à partir de votre adresse électronique du gouvernement du Canada à [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca)
