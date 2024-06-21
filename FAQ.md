@@ -150,7 +150,7 @@ While the EODMS catalog contains over 3.5M aerial photo records, only a percenta
 ![image](https://github.com/eodms-sgdot/eodms-website/assets/103065262/511f3cab-3ba7-48fe-843b-056080adaf77)
 
 > [!WARNING]
-> While pricing may show N/A, these images are not free and payment will be requested to you by the NAPL order desk separately, after you submit. For complete list of pricing you can visit: https://www.nrcan.gc.ca/earth-sciences/geomatics/satellite-imagery-air-photos/air-photos/photo-collection/9707
+> While pricing may show N/A, these images are not free and payment will be requested separately, after submission, from you by the NAPL order desk separately, by email from [napl-pna@nrcan-rncan.gc.ca](mailto:napl-pna@nrcan-rncan.gc.ca). For complete pricing you can visit: https://www.nrcan.gc.ca/earth-sciences/geomatics/satellite-imagery-air-photos/air-photos/photo-collection/9707
 
 4. Finally enter a name for your order and any additional comments, e.g. a custom image resolution, the reason you are making this purchase. If you want an oblique photo you can specify that here. 
 5. Your order is now submitted to NAPL. Your order will appear in "Orders" screen as "SAVED" which is correct. You will also receive an email confirming receipt of your cart. Payment will be requested by the NAPL order desk my phone or email.
