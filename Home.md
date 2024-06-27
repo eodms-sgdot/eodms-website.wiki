@@ -10,7 +10,7 @@ With its large landmass and the longest coastline in the world, Canada relies on
 
 # Investments
 
-NRCan has managed its satellite ground stations data archive, in partnership with the private sector, since 1972. Recent investments were made by [Budget 2012 (Complete)](https://budget.canada.ca/2012/plan/chap3-1-eng.html#a50) which delivered four (4) new 13-metre antennas as well as EODMS, and [Budget 2021 (Active)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) which aims to add more antenna capacity, streamlining data services using [Digital Standards](https://www.canada.ca/en/government/system/digital-government/government-canada-digital-standards.html) including migration to [OGC APIs](https://ogcapi.ogc.org/), adapting the [GC Cloud Strategy](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/cloud-services/cloud-adoption-strategy-2023-update.html); and publishing more analysis ready data.
+NRCan has managed its satellite ground stations data archive, in partnership with the private sector, since 1972. Recent investments were made by [Budget 2012 (Complete)](https://budget.canada.ca/2012/plan/chap3-1-eng.html#a50) which delivered four (4) new 13-metre antennas as well as EODMS, and [Budget 2021 (Active)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) which aims to add more antenna capacity, streamlining data services using [Digital Standards](https://www.canada.ca/en/government/system/digital-government/government-canada-digital-standards.html) including migration to [OGC APIs](https://ogcapi.ogc.org/), adapting the [GC Cloud Strategy](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/cloud-services/cloud-adoption-strategy-2023-update.html); and publishing more [analysis ready data](https://ceos.org/ard/).
 
 # Services
 
@@ -48,9 +48,9 @@ Le Système de gestion des données d'observation de la Terre (SGDOT) est le sys
 
 Avec sa vaste masse continentale et le plus long littoral du monde, le Canada s'appuie sur l'imagerie satellitaire pour gérer ses terres et ses frontières. Fournir ces données géospatiales de base aux Canadiens est un mandat de RNCan.
 
-# Histoire
+# Investissements
 
-RNCan gère ses archives de données de stations satellitaires au sol, en partenariat avec le secteur privé, depuis 1972. Des investissements récents ont été réalisés par le [Budget 2012 (terminé)](https://budget.canada.ca/2012/plan/chap3-1-fra.html#a49) qui a livré quatre (4) nouvelles antennes de 13 mètres ainsi que le SGDOT, ainsi que le [Budget 2021 (actif)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) qui vise à ajouter plus de capacité d'antenne et à améliorer les services de données à l'aide de [Normes relatives au numérique](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/normes-numeriques-gouvernement-canada.html) par ex. OGC et publier davantage de données prêtes à être analysées.
+RNCan gère ses archives de données de stations satellitaires au sol, en partenariat avec le secteur privé, depuis 1972. Des investissements récents ont été réalisés par le [Budget 2012 (terminé)](https://budget.canada.ca/2012/plan/chap3-1-fra.html#a49) qui a livré quatre (4) nouvelles antennes de 13 mètres ainsi que le SGDOT, ainsi que le [Budget 2021 (actif)](https://www.budget.canada.ca/2021/report-rapport/p2-en.html#91) qui vise à ajouter plus de capacité d'antenne et à améliorer les services de données à l'aide de [Normes relatives au numérique](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/normes-numeriques-gouvernement-canada.html), y compris la migration vers les [API de l'OGC](https://ogcapi.ogc.org/), en adaptant [la stratégie cloud du GC](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/services-informatique-nuage/strategie-adoption-informatique-nuage-mise-a-jour-2023.html); et publier davantage de [données prêtes à être analysées](https://ceos.org/ard/).
 
 # Service
 
