@@ -6,7 +6,7 @@ The Earth Obervation Data Management System (EODMS) is the Government of Canada'
 
 # Context
 
-With its large landmass and the longest coastline in the world, Canada relies on satellite imagery to manage its land and borders. Providing this core geospatial data to Canadians is a mandate of NRCan. 
+With its large landmass and the longest coastline in the world, Canada relies on satellite imagery to manage its land and borders. Providing Earth observation data to Canadians is mandate of NRCan. 
 
 # Investments
 
@@ -46,7 +46,7 @@ Le Système de gestion des données d'observation de la Terre (SGDOT) est le sys
 
 # Contexte
 
-Avec sa vaste masse continentale et le plus long littoral du monde, le Canada s'appuie sur l'imagerie satellitaire pour gérer ses terres et ses frontières. Fournir ces données géospatiales de base aux Canadiens est un mandat de RNCan.
+Avec sa vaste masse continentale et le plus long littoral du monde, le Canada s'appuie sur l'imagerie satellitaire pour gérer ses terres et ses frontières. 
 
 # Investissements
 
