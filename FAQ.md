@@ -266,6 +266,18 @@ e.g. `RCMX_OKXXXXXX_PKXXXXXXX_1_BEAMMODE_20XXXXXX_XXXXXX_VV_VH_GRD.zip, RCMX_OKX
 
 Often images are acquired in longer swaths and then when processed, are broken down into multiple products/images. SAR image processing applications can typically stitch them back together.
 
+## How do I view my past orders?
+
+1. Login to EODMS
+2. From the start tab, click the "Orders" link
+
+![image](https://github.com/user-attachments/assets/6a4fa2c5-79ee-4ea0-9b92-2a2e1d2a4050)
+
+3. In the case of NAPL, change the dropdown to "Saved" 
+
+![image](https://github.com/user-attachments/assets/4a0cccb1-a7c6-4aa9-a255-1b83dfa72ba9)
+
+
 # User Account Information
 
 ## How do I register for an account?
