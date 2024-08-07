@@ -211,6 +211,17 @@ Ordering times can vary. You can always followup on the status on your order by 
 9. Under the "Standing Order" tab and check the "Enable Standing Orders" checkbox. Enter "5" or less into the Maximum number of standing orders field. Select Delivery Type to "Download".
 10. Click "Save".
 
+## How do I view my past orders?
+
+1. Login to EODMS
+2. From the start tab, click the "Orders" link
+
+![image](https://github.com/user-attachments/assets/6a4fa2c5-79ee-4ea0-9b92-2a2e1d2a4050)
+
+3. In the case of NAPL, change the dropdown to "Saved" 
+
+![image](https://github.com/user-attachments/assets/4a0cccb1-a7c6-4aa9-a255-1b83dfa72ba9)
+
 # Download
 ## How do I download my order data?
 
@@ -265,18 +276,6 @@ In some cases yes. For RADARSAT-1, You do not even need to login. Simply
 e.g. `RCMX_OKXXXXXX_PKXXXXXXX_1_BEAMMODE_20XXXXXX_XXXXXX_VV_VH_GRD.zip, RCMX_OKXXXXXX_PKXXXXXXX_2_BEAMMODE_20XXXXXX_XXXXXX_VV_VH_GRD.zip`
 
 Often images are acquired in longer swaths and then when processed, are broken down into multiple products/images. SAR image processing applications can typically stitch them back together.
-
-## How do I view my past orders?
-
-1. Login to EODMS
-2. From the start tab, click the "Orders" link
-
-![image](https://github.com/user-attachments/assets/6a4fa2c5-79ee-4ea0-9b92-2a2e1d2a4050)
-
-3. In the case of NAPL, change the dropdown to "Saved" 
-
-![image](https://github.com/user-attachments/assets/4a0cccb1-a7c6-4aa9-a255-1b83dfa72ba9)
-
 
 # User Account Information
 
