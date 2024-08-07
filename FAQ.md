@@ -186,7 +186,7 @@ A failed email notification for an order is often for the following reasons:
 2. For RCM: For public users, orders often fail because an order was placed on an item that is not available to the public. For more information on RCM open data, consult https://github.com/eodms-sgdot/eodms-website/wiki#public. 
 3. For any other situation, we invite you to re-submit your order using the Resubmit option as follows:
 
-# How do I resubmit an order
+## How do I resubmit an order
 
 1. To verify the order failed reason, simply click on the Order Status link on the homepage and then on the order name. Use the Contact Us page if you still require help.
 
