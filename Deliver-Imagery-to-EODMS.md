@@ -8,7 +8,7 @@ Required: Provider's AWS account number and ideally, role that they will use to 
  
 EODMS side:
 - Create specific role for the provider account 
-- Grant role access to bucket (restrict by path)
+- Grant role access to bucket (restricted by prefix)
 
 Provider side:
 - Assume role created, above.
