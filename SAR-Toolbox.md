@@ -4,6 +4,10 @@
 
 The scope of the Earth Observation Data Management System (EODMS) is to provide users the ability to search and download Level 1 products from a range of satellites to fulfill their information needs. The application of Level 1 products from SAR satellites typically requires the use of special processing software and a high degree of expertise. To ease the application of products from RADARSAT-2 (R2) and the RADARSAT Constellation Mission (RCM), the Canada Centre for Mapping and Earth Observation (CCMEO) developed the SAR Toolbox (ST). The SAR Toolbox is integrated within EODMS and allows users to select a variety of processing options. Because the SAR Toolbox operates in a semi-automated manner, its use does not require significant interaction or SAR know-how. The SAR Toolbox allows users to define, save and reuse custom processing sequences. EODMS will notify users once processing has completed and the resultant products are available for download.
 
+# Access
+
+SAR Toolbox is currently available to Government of Canada employees as well as all [RCM vetted users](https://www.asc-csa.gc.ca/eng/satellites/radarsat/access-to-data/how-to-become-a-user.asp).
+
 # Processing Methods
 
 The products available from the SAR Toolbox have been selected through cross-department consultations and can be grouped as follows: Low-level, pre-processing products with a wide user base such as orthorectification, speckle filtering and more; Mid-level products such as polarimetric decompositions and others to enable broad use of RCM’s new Compact Polarimetric (CP) beam modes; and High level downstream products relating to land deformation (InSAR) and lake ice extent, which can inform the operations of the Government of Canada. 
