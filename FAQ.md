@@ -235,7 +235,9 @@ Alternatively, you may use `wget` utility available on Windows and Mac/Linux. Us
 
 For a restricted cart, using username and password (for RCM data):
 
+```bash
  wget --recursive -e robots=off --no-parent -l inf --no-directories --http-user XXX --http-password XXX https://data.eodms-sgdot.nrcan-rncan.gc.ca/rcm/carts/123456789-cc12-4e0b-93dc-b11ab84fd1fd/
+```
 
 For, for public cart (e.g. NAPL, RADARSAT-1, Canada Lands) you may run without username and password:
 
@@ -244,13 +246,17 @@ wget --recursive -e robots=off --no-parent -l inf --no-directories https://data.
 ```
 
 You can also bulk download open data, such as all the NRCan emergency flood maps for 2023
+
 ```bash
 wget --recursive -e robots=off --no-parent -l inf --no-directories https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/EGS/2023/Flood/CAN/QC/
 ```
-...or all the NAPL photos for roll number 22042 captured of Tuktoyaktuk, NWT:
-```
+
+or all the NAPL photos for roll number 22042 captured of Tuktoyaktuk, NWT:
+
+```bash
 wget --recursive -e robots=off --no-parent -l inf --no-directories https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/NAPL_PNA/22000/22042/
 ```
+
 If you are on Windows, you can download `wget` from https://eternallybored.org/misc/wget/. You can also customize directory options per https://www.gnu.org/software/wget/manual/wget.html#Directory-Options. `CTRL+C` to interrupt. 
 
 For long term automation, we recommend the https://github.com/eodms-sgdot/eodms-cli to perform searches, save results and downloads all from the command line.
