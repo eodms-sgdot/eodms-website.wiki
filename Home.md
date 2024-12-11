@@ -1,4 +1,4 @@
-[(français)](https://github.com/eodms-sgdot/eodms-website/wiki/Home/_edit#sgdot)
+[(français)](https://github.com/eodms-sgdot/eodms-website/wiki/Home#sgdot)
 
 # EODMS
 
