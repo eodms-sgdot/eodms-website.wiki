@@ -1,3 +1,5 @@
+[français](https://github.com/eodms-sgdot/eodms-website/wiki/NMSO4EO#aper%C3%A7u)
+
 # Overview
 
 The NMSO4EO is a diverse collection of supply arrangements to provide commercial Earth observation imagery to the Government of Canada. All departments are encouraged to select this vehicle for all imagery procurement. Call-up imagery is delivered to EODMS and then picked up by the end user. The 2023 renewal brings new variety including image subscriptions, web map services (streaming), as well as the addition of **Indigenous peoples** as free recipients to all imagery. 
