@@ -1,3 +1,5 @@
+[english](https://github.com/eodms-sgdot/eodms-website/wiki/FAQ)
+
 # Site Web
 
 ## L'application est si petite. Puis-je l'agrandir ?
@@ -241,4 +243,12 @@ Malheureusement non. Vous pouvez cependant créer un nouveau compte et tout priv
 
 1. Cliquez sur le lien de connexion
 2. Remplissez uniquement votre nom d'utilisateur dans la zone de texte du nom d'utilisateur
-3. Enfin, cliquez sur le lien "Vous avez oublié votre mot de passe ?" et dites "OK" au message suivant pour recevoir un
+3. Enfin, cliquez sur le lien "Vous avez oublié votre mot de passe ?" et dites "OK" au message suivant pour recevoir un mot de passe temporaire par e-mail.
+
+## J'ai oublié mon nom d'utilisateur. Comment puis-je le récupérer ?
+
+Vous pouvez contacter l'équipe de support d'EODMS à eodms-sgdot@nrcan-rncan.gc.ca et il vous sera fourni par e-mail.
+
+## Puis-je m'inscrire à EODMS si je n'appartiens pas à une organisation ?
+
+Oui. Il suffit de choisir le type d'organisation, "Public" lors de l'inscription.
