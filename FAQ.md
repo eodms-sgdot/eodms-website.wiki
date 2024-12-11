@@ -1,3 +1,5 @@
+[français](https://github.com/eodms-sgdot/eodms-website/wiki/Foire-Aux-Questions)
+
 # Website
 
 ## The application is so small. Can I make it bigger?
