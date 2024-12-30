@@ -57,12 +57,17 @@ Pour trouver une photo aérienne particulière :
 
 Pour trouver des données près d'une zone souhaitée (par exemple, une Bibliothèque nationale de photos aériennes (NAPL) sur Barry's Bay, ON, CA), il suffit de :
 
-1. Cliquer sur "Sélectionner une zone d'intérêt"
-2. OPTION 1 : Sélectionner l'option "Dessiner une zone"
-   - Sélectionnez une option de forme rose, par exemple le rectangle.
-   - Sur la carte, dessinez une forme autour de la zone d'intérêt.
-3. OPTION 2 : Utiliser l'option "Entrer des coordonnées" et entrer une latitude et une longitude, puis cliquer sur "Dessiner"
-   Observez un "X" sur les coordonnées que vous avez entrées.
+1. Dans l'onglet Recherche, cliquez sur "Sélectionner une zone d'intérêt"
+2. Cliquez sur l'une des options : ![image](https://github.com/user-attachments/assets/daeb47af-8232-4d4e-bac4-9dc81e1cfc6d)
+
+par exemple, l'option "Dessiner une zone"
+
+- Sélectionnez une option de forme rose, par exemple le rectangle.
+- Sur la carte, dessinez une forme autour de la zone d'intérêt.
+
+par exemple, l'option "Entrer des coordonnées" et entrez une latitude et une longitude, puis cliquez sur "Dessiner"
+
+- Observez un "X" sur les coordonnées que vous avez entrées.
 
 ## J'ai effectué une recherche de données et je ne vois aucun résultat ?
 
