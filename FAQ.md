@@ -57,12 +57,16 @@ To find a particular air photo:
 
 To find data near a desired area (e.g. a National Air Photo Library (NAPL) over Barry's Bay, ON, CA) simply
 
-1. Click "Select an Area of Interest" 
-2. OPTION 1: Select the "Draw an Area" option
- - Select a pink shape option e.g. the Rectangle.
- - On the map, and draw a shape around the area of interest.
-3. OPTION 2: Use the "Enter Coordinates" option and enter a latitude and longitude and click "Draw"
-    Observe an "X" over the coordinates you entered
+1. On the Search tab, Click "Select an Area of Interest" 
+2. Click one of the options: 
+![image](https://github.com/user-attachments/assets/daeb47af-8232-4d4e-bac4-9dc81e1cfc6d)
+
+e.g. "Draw an Area" option
+- Select a pink shape option e.g. the Rectangle.
+- On the map, and draw a shape around the area of interest.
+
+e.g. "Enter Coordinates" option and enter a latitude and longitude and click "Draw"
+- Observe an "X" over the coordinates you entered
 
 ## I did a search for data and I am not seeing any results?
 
