@@ -26,7 +26,7 @@ The NMSO4EO is a diverse collection of supply arrangements to provide commercial
 # Access
 
 Imagery already purchased is available for free download to all Federal employees and Indigenous peoples. 
-1. Users can [register](https://github.com/eodms-sgdot/eodms-website/wiki/FAQ#how-do-i-register-for-an-account) on EODMS
+1. Users can [self-register on EODMS](https://www.eodms-sgdot.nrcan-rncan.gc.ca/)
 2. Select "Government of Canada" or "Indigenous Peoples of Canada" in their profile
 3. Email their username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Federal employees should copy the [department contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso).
 
