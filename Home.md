@@ -2,7 +2,7 @@
 
 # EODMS
 
-The Earth Obervation Data Management System (EODMS) is the Government of Canada's archive and access system for federal Earth observation images including air photos and satellite imagery. The system is operated by [Canada Centre for Mapping and Earth Observation (CCMEO)](https://natural-resources.canada.ca/research-centres-and-labs/canada-centre-for-mapping-and-earth-observation/25735) under Natural Resources Canada (NRCan). Open data (e.g. Sentinel, RADARSAT) is also mirrored on the [AWS Open Dataset Registry](https://registry.opendata.aws/?search=managedBy:natural%20resources%20canada) as well as [GEO.ca](https://geo.ca/home/).
+The Earth Observation Data Management System (EODMS) is the Government of Canada's archive and access system for federal Earth observation images including air photos and satellite imagery. The system is operated by [Canada Centre for Mapping and Earth Observation (CCMEO)](https://natural-resources.canada.ca/research-centres-and-labs/canada-centre-for-mapping-and-earth-observation/25735) under Natural Resources Canada (NRCan). Open data (e.g. Sentinel, RADARSAT) is also mirrored on the [AWS Open Dataset Registry](https://registry.opendata.aws/?search=managedBy:natural%20resources%20canada) as well as [GEO.ca](https://geo.ca/home/).
 
 # Context
 
