@@ -35,9 +35,8 @@ NRCan has managed its satellite ground stations data archive, in partnership wit
 
 ## GC Only 🇨🇦
 
-- RADARSAT-2 image products ordered by Government of Canada.
-- RCM: All image products. Email EODMS username from your Government of Canada email address to [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca)
-- ALOS-2 mirror products
+- RCM and RADARSAT-2 image products ordered by Government of Canada. Email EODMS username from your Government of Canada email address to [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca)
+- ALOS-2 mirror products. Email EODMS username from your Government of Canada email address to the [EODMS Mailbox](mailto:eodms-sgdot@nrcan-rncan.gc.ca)
 ---
 
 # SGDOT
@@ -76,4 +75,4 @@ RNCan gère ses archives de données de stations satellitaires au sol, en parten
 ## GC uniquement 🇨🇦
 
 - Produits d'images RADARSAT-2 et MCR commandés par le gouvernement du Canada. Envoyez le nom d'utilisateur SGDOT à partir de votre adresse électronique du gouvernement du Canada à [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca)
-- Produits miroir ALOS-2
+- Produits miroir ALOS-2. Envoyez le nom d'utilisateur SGDOT à partir de votre adresse électronique du gouvernement du Canada à [EODMS-SGDOT](mailto:eodms-sgdot@nrcan-rncan.gc.ca)
