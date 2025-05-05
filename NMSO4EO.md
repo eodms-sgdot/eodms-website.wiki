@@ -30,10 +30,11 @@ Imagery already purchased is available for free download to all Federal employee
 2. Select "Government of Canada" or "Indigenous Peoples of Canada" in their profile
 3. Email their username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Federal employees should copy the [department contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso).
 
-For Government of Canada employees who have received a delivery notification from a provider, imagery can be retrieved from [Data Delivery Web Directory `https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), by navigating to the appropriate department folder e.g. `../nrcan/`, then satellite-sensor subfolder e.g. `/lg/lg/`.
+For Government of Canada employees who have received a delivery notification from a provider, imagery can be retrieved from [Data Delivery Web Directory `https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), by navigating to the appropriate department folder e.g. `../nrcan/`, then to the satellite-sensor subfolder e.g. `/lg/lg/`.
 
 > [!NOTE]
-> Older data for which EODMS has a loader built are ingested into the EODMS catalog, are deleted from the `Web Directory` after 15 days, and can be ordered through the EODMS, thereafter. Newer data for which EODMS does not have yet have a loader built (e.g. WorldView Legion, Capella, ICEYE)W are staged on the Web Directory, indefinately. Once a loader is build by the EODMS team, the data is purged from the Web Directory]
+> ### Loaded vs. Unloaded Deliveries
+> Data for which EODMS has a loader built (e.g., WorldView-3, GeoEye) are ingested into the EODMS catalog, are deleted from the `Data Delivery Web Directory` after 15 days, and can be [searched and ordered](https://github.com/eodms-sgdot/eodms-website/wiki/FAQ/) normally through EODMS thereafter. Newer data for which EODMS does not yet have a loader available (e.g., WorldView Legion, Capella, ICEYE) cannot be ingested into the catalog for search/order and are staged on the `Data Delivery Web Directory` indefinitely. Once a loader is built by the EODMS team, the data is purged from the Web Directory, as described above.
 
 # Sharing
 
