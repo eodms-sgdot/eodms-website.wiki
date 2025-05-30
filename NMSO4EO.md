@@ -30,7 +30,7 @@ Imagery already purchased is available for free download to all Federal employee
 2. Select "Government of Canada" or "Indigenous Peoples of Canada" in their profile
 3. Email their username to [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Federal employees should copy the [department contact](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso).
 
-For Government of Canada employees who have received a delivery notification from a provider, imagery can be retrieved from the [Data Delivery Web Directory (`https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/`)](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), and navigating to the appropriate department folder e.g. `../nrcan/`, then to the satellite-sensor subfolder e.g. `/lg/lg/`.
+For Government of Canada employees who have received a delivery notification from a provider, imagery can be retrieved from the [Data Delivery Web Directory (`https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/`)](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), entering your EODMS username and password, and navigating to the appropriate department folder e.g. `../nrcan/`, then to the satellite-sensor subfolder e.g. `/lg/lg/`.
 
 > [!NOTE]
 > ### Loaded vs. Unloaded Deliveries
