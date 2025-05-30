@@ -34,7 +34,9 @@ For Government of Canada employees who have received a delivery notification fro
 
 > [!NOTE]
 > ### Loaded vs. Unloaded Deliveries
-> Data for which EODMS has a loader built (e.g., WorldView-3, GeoEye) are ingested into the EODMS catalog, are deleted from the `Data Delivery Web Directory` after 15 days, and can be [searched and ordered](https://github.com/eodms-sgdot/eodms-website/wiki/FAQ/) normally through EODMS thereafter. Newer data for which EODMS does not yet have a loader available (e.g., WorldView Legion, Capella, ICEYE) cannot be ingested into the catalog for search/order and are staged on the `Data Delivery Web Directory` indefinitely. Once a loader is built by the EODMS team, the data is purged from the Web Directory, as described above.
+> **Loaded**: Data for which EODMS has a loader built (e.g., WorldView-3, GeoEye) are ingested into the EODMS catalog, are deleted from the `Data Delivery Web Directory` after 15 days, and can be [searched and ordered](https://github.com/eodms-sgdot/eodms-website/wiki/FAQ/) normally through EODMS thereafter. 
+>
+> **Unloaded**: Newer data for which EODMS does not yet have a loader available (e.g., WorldView Legion, Capella) cannot yet be ingested into the catalog for search/order and are instead staged on the [Data Delivery Web Directory (`https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/`)](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), **indefinitely**. Once a loader is built by the EODMS team, the data is ingested and deleted, per above.
 
 # Sharing
 
