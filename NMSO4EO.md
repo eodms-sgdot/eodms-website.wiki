@@ -21,7 +21,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 |<img title="Airbus" src="https://intelligence.airbus.com/_next/static/media/logo-white.fe97b2d9.svg" width="200">|2025-04-30|[Agreement](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC1/2024/05/27/3021b10fb8827094008a96e9a7f06d11/billingual_nmso_cw2292354_e60pi-22satl-011_airbus_-_commercial_satellite_imagery_fullyexecuted.pdf) <br/>[Pricing](https://sosa.canadabuys.canada.ca/cds-priv/public/UNSPSC2/2025/05/14/74467f27767cf603d6958747d5a71e22/annex_a_-_airbus_price_list_nmso_final_2024may23_revised_may_2025.xlsx) <br/>[Award Notice](https://canadabuys.canada.ca/en/tender-opportunities/award-notice/ws3790065711-cw2292348-acm167979030)|Optical|Pléiades Neo Constellation, Pléiades Constellation, TSX-1 satellite, TDX-1 satellite, PAZ satellite|
 
 > [!NOTE]
-> Federal employees should select the myKey option to login to buyandsell for the first time. After that, click the pricing/agreement link above again.
+> Federal employees should confirm they are on GC network before clicking the pricing/agreement link. Select the myKey option to login for the first time. After that, click the pricing/agreement a second time, and observe the excel/pdf agreement/pricing document automatically downloads in your browser. 
 
 > [!NOTE]
 > [Provider procedure to delivery imagery to the Government of Canada](https://github.com/eodms-sgdot/eodms-website/wiki/Deliver-Imagery-to-EODMS)
