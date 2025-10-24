@@ -6,7 +6,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 
 # Providers
 
-|Provider|Expiry|Offer|Products|Satellites|
+|Provider|Expiry|Offer|Products|Samples|
 | -------|------|-----|--------|----------|
 |<img title="SI Imaging Services" src="https://si-imaging.com/theme/responsive_SIIS/include/img/ftop_logo.svg" width="200"><br>|2024-04-30|[Agreement](https://buyandsell.gc.ca/cds-priv/public/UNSPSC1/2023/08/22/feca1febf1ceeb12059db254a79f0e78/billingual_nmso_cw2294642_e60pi-22satl006pi_si-imaging_-_commercial_satellite_imagery_-_coun_1_1.pdf) <br/>[Award Notice](https://canadabuys.canada.ca/en/tender-opportunities/award-notice/ws3790065711-cw2292348-acm168064629) <br/>[Pricing](https://buyandsell.gc.ca/cds-priv/public/UNSPSC1/2023/08/22/bd43be668e15efa0249efbaa529b23f7/annex_a_-_offeror_price_list_annexe_a_-_prix_de_loffrant_apr252023.pdf)|Optical|Kompsat|
 |<img title="ICEYE" src="https://github.com/eodms-sgdot/eodms-website/assets/103065262/66223aa5-4dfe-4aab-b039-9cd9d7111ddf" width="200">|2024-04-30|[Agreement](https://buyandsell.gc.ca/standing-offers-and-supply-arrangements-application/CW2292348-ACM174847256) <br/>[Public](https://buyandsell.gc.ca/procurement-data/standing-offers-and-supply-arrangements/CW2292348-ACM-174847256) <br/>[Pricing](https://buyandsell.gc.ca/cds-priv/public/UNSPSC1/2023/05/01/1366e6b74af2c6cd2b8962fabab7e580/financial_offer_-_annex_a-_offeror_s_price_list.pdf)|SAR|[ICEYE sample: `/dnd/iceye/sar/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/iceye/sar/)|
