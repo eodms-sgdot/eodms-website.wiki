@@ -26,6 +26,9 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 > [!NOTE]
 > [Provider procedure to delivery imagery to the Government of Canada](https://github.com/eodms-sgdot/eodms-website/wiki/Deliver-Imagery-to-EODMS)
 
+> [!NOTE]
+> Prospective suppliers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca). Visit https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business to get an SAP Ariba account to respond to the NMSO4EO RFI.
+
 # Access
 
 Imagery already purchased by the Government of Canada is available for free download to all Federal employees and Indigenous peoples. 
@@ -66,6 +69,9 @@ Le NMSO4EO est une collection diversifiée d'arrangements d'approvisionnement po
 
 > [!NOTE]
 > [Procédure du fournisseur pour livrer des images au gouvernement du Canada](https://github.com/eodms-sgdot/eodms-website/wiki/Deliver-Imagery-to-EODMS)
+
+> [!NOTE]
+> Les fournisseurs potentiels peuvent communiquer avec [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca). Visitez https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business pour obtenir un compte SAP Ariba afin de répondre à la demande d'information.
 
 # Accès
 
