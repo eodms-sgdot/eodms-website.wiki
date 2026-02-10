@@ -4,7 +4,7 @@
 
 The NMSO4EO is a diverse collection of non-competitive supply arrangements to provide commercial Earth observation imagery to the Government of Canada. All departments are encouraged to select this vehicle for all imagery procurement. Providers deliver imagery to the designated archive, EODMS, from which the ordering users and re-use users can pickup the data. The 2023 renewal brings new variety including image subscriptions, web map services (streaming), as well as the addition of **Indigenous peoples** as free recipients to all imagery. 
 
-# [Providers](https://sosa.canadabuys.canada.ca/my-agreements?search_api_views_fulltext=CW2292348&apply_filter=yes&sort_by=search_api_relevance&items_per_page=10&edit-submit-wetkit-search-api=Search)
+# Providers
 
 |Provider|Offer|Products|Samples|
 | -------|-----|--------|----------|
@@ -31,7 +31,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 ## Prospective Providers
 
 > [!NOTE]
-> Prospective providers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca) and/or Visit https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business to get an SAP Ariba account to respond to the NMSO4EO RFI.
+> Prospective providers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca). Visit https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business to get an SAP Ariba account to respond to the NMSO4EO RFI.
 
 # Access
 
