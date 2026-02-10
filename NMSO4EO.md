@@ -23,13 +23,15 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 > [!NOTE]
 > Federal employees should confirm they are on GC network before clicking the pricing/agreement link. Select the myKey option to login for the first time. After that, click the pricing/agreement a second time, and observe the excel/pdf agreement/pricing document automatically downloads in your browser. 
 
+## Active Providers
+
 > [!NOTE]
 > [Provider procedure to delivery imagery to the Government of Canada](https://github.com/eodms-sgdot/eodms-website/wiki/Deliver-Imagery-to-EODMS)
 
-<div id="prospective"></div>
+## Prospective Providers
 
 > [!NOTE]
-> Prospective suppliers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca). Visit https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business to get an SAP Ariba account to respond to the NMSO4EO RFI.
+> Prospective providers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca) and/or Visit https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business to get an SAP Ariba account to respond to the NMSO4EO RFI.
 
 # Access
 
