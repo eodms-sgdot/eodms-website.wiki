@@ -8,7 +8,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 
 |Provider|Offer|Products|Samples|
 | -------|-----|--------|----------|
-|<img title="SI Imaging Services" src="https://si-imaging.com/theme/responsive_SIIS/include/img/ftop_logo.svg" width="200"><br>|[Agreement](https://sosa.canadabuys.canada.ca/CW2294642)|Optical|Kompsat|
+|<img title="SI Imaging Services" src="https://si-imaging.com/theme/responsive_SIIS/include/img/ftop_logo.svg" width="200"><br>|[Agreement](https://sosa.canadabuys.canada.ca/CW2294642)|Optical|[Kompsat-3](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/k3/k3)|
 |<img title="ICEYE" src="https://github.com/eodms-sgdot/eodms-website/assets/103065262/66223aa5-4dfe-4aab-b039-9cd9d7111ddf" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292786)|SAR|[ICEYE sample: `/dnd/iceye/sar/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/iceye/sar/)|
 |<img title="GHGSat" src="https://sky-brokers.com/wp-content/uploads/2022/03/GHGSat-logo.webp" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2294101) | Atmospheric Methane Abundance, Emission Rate|GHGSat-C|
 |<img title="Pixxel Space Technologies" src="https://cdn.prod.website-files.com/602ca6bcbe64eee6c15a1b47/611623bf22a2a549a1443716_Light%20logo%402x-p-500.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2294132-ACM176009609)|Hyperspectral|Firefly, Honeybee|
@@ -17,7 +17,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 |<img title="Planet Labs" src="https://companieslogo.com/img/orig/PL_BIG.D-066f3e9c.png?t=1720244493" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2329904)|Optical|[sample: `/nrcan/skysat/skysat/` (Jasper, AB)](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/nrcan/skysat/skysat/) SPOT4-7, RapidEye, PlanetScope, SkySat<br> **subscription service|
 |<img title="MAXAR" src="https://latestlogo.com/wp-content/uploads/2025/10/vantor-logo-scaled.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2294108)|Optical|WorldView-1, WorldView-2, WorldView-3, GeoEye-1, IKONOS, QuickBird, WorldView-4, <br>WorldView Legion ([sample: `/dnd/lg/lg/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/lg/lg/)), Precision3D ([sample: `/dnd/p3d/p3d`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/p3d/p3d/))|BOTH call-up ordering, subscription service|
 |<img title="Satellogic" src="https://hs-26862913.f.hubspotemail-eu1.net/hub/26862913/hubfs/Satellogic%20-%20with%20background%20-%20newsletter-Jul-24-2023-09-17-46-8834-PM.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292737)|Multi-spectral|Nusat [sample: `/nrcan/nusat/nusat/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/nrcan/nusat/nusat/)|
-|<img title="Wyvern Space" src="https://wyvern.space/wp-content/uploads/2023/07/White-tagline.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292348-ACM157726209-1)|Hyperspectral|Dragonette|
+|<img title="Wyvern Space" src="https://wyvern.space/wp-content/uploads/2023/07/White-tagline.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292348-ACM157726209-1)|Hyperspectral|[Dragonette](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/wyvern/wyvern/)|
 |<img title="Airbus" src="https://intelligence.airbus.com/_next/static/media/logo-white.fe97b2d9.svg" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292354)|Optical|Pléiades Neo Constellation, Pléiades Constellation, TSX-1 satellite, TDX-1 satellite, PAZ satellite|
 
 > [!NOTE]
