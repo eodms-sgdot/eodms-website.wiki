@@ -26,6 +26,8 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 > [!NOTE]
 > [Provider procedure to delivery imagery to the Government of Canada](https://github.com/eodms-sgdot/eodms-website/wiki/Deliver-Imagery-to-EODMS)
 
+<div id="prospective"/>
+
 > [!NOTE]
 > Prospective suppliers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca). Visit https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business to get an SAP Ariba account to respond to the NMSO4EO RFI.
 
