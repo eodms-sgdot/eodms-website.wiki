@@ -31,7 +31,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 ## Prospective Providers
 
 > [!NOTE]
-> Prospective providers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca). Visit https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-register-your-business to get an SAP Ariba account to respond to the NMSO4EO RFI.
+> Prospective providers may contact [David.Lee@tpsgc-pwgsc.gc.ca](mailto:David.Lee@tpsgc-pwgsc.gc.ca) to get started. 
 
 # Access
 
