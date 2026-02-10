@@ -6,7 +6,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 
 # Providers
 
-|Provider|Offer|Products|Samples|
+|Provider|Offer (GC Network)|Products|Samples|
 | -------|-----|--------|----------|
 |<img title="SI Imaging Services" src="https://si-imaging.com/theme/responsive_SIIS/include/img/ftop_logo.svg" width="200"><br>|[Agreement](https://sosa.canadabuys.canada.ca/CW2294642)|Optical|[Kompsat-3](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/k3/k3)|
 |<img title="ICEYE" src="https://github.com/eodms-sgdot/eodms-website/assets/103065262/66223aa5-4dfe-4aab-b039-9cd9d7111ddf" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292786)|SAR|[ICEYE sample: `/dnd/iceye/sar/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/iceye/sar/)|
