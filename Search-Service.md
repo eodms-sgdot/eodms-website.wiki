@@ -16,13 +16,14 @@ You can access the EODMS search service through the Radiant Earth STAC Browser:
 - Search by geographic area, date range, and data type
 - Preview available imagery
 
-<img width="1518" height="768" alt="image" src="https://github.com/user-attachments/assets/fc64f7b5-953d-4ded-9092-a58e00020de5" />
+<img alt="image" src="https://github.com/user-attachments/assets/375b9c9e-7f80-496c-8ac5-2abab0158235" />
+
 
 **For Browse:** Visit [https://radiantearth.github.io/stac-browser/#/external/eodms-sgdot.nrcan-rncan.gc.ca/search](https://radiantearth.github.io/stac-browser/#/external/eodms-sgdot.nrcan-rncan.gc.ca/search) to:
 - Browse and filter available Earth observation datasets
 - Explore collections and metadata
 
-<img width="1518" height="768" alt="image" src="https://github.com/user-attachments/assets/851a8d90-48e9-4ad7-9394-c6ad0697c002" />
+<img alt="image" src="https://github.com/user-attachments/assets/851a8d90-48e9-4ad7-9394-c6ad0697c002" />
 
 
 ## Using the Search Service in QGIS
