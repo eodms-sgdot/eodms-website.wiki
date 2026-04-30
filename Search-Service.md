@@ -44,6 +44,9 @@ Launch QGIS on your computer.
 - Browse available collections
 - Click and drag datasets into your map to add them to your project
 
+<img width="887" height="632" alt="image" src="https://github.com/user-attachments/assets/2be17614-b65f-4bc4-85e2-a57b0a8651f9" />
+
+
 ## Support
 
 For technical issues or questions about the EODMS Search Service, please contact the EODMS team or visit our support portal.
