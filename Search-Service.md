@@ -42,14 +42,26 @@ Launch QGIS on your computer.
   - **URL:** `www.eodms-sgdot.nrcan-rncan.gc.ca/search`
 - Set feature limit to **100 features per page** for optimal performance
 - Maximum recommended limit: **500 features** to avoid timeouts and performance degradation
-- Click **Ok**.
+- (Optional) Under Authentication, click "+"
+  - **Name:** EODMS AAA Service
+  - Change **API Header** to **OAuth2 authentication**
+  - **Grant flow**: Resource Owner
+  - Token URL: `https://www.eodms-sgdot.nrcan-rncan.gc.ca/aaa/v1/login`
+  - Refresh URL: `https://www.eodms-sgdot.nrcan-rncan.gc.ca/aaa/v1/refresh`
+  - Username: _Your EODMS Username_
+  - Password: _Your EODMS Password
+  - Click **Save**
+
+<img alt="image" src="https://github.com/user-attachments/assets/83dc760e-c798-436b-8777-a057a70615d8" />
+
+- Click **OK**
 
 ### Step 3: Browse and Select Data
 - Click **Connect**
 - Browse available collections
 - Click and drag datasets into your map to add them to your project
 
-<img width="887" height="632" alt="image" src="https://github.com/user-attachments/assets/2be17614-b65f-4bc4-85e2-a57b0a8651f9" />
+<img alt="image" src="https://github.com/user-attachments/assets/2be17614-b65f-4bc4-85e2-a57b0a8651f9" />
 
 
 ## Support
