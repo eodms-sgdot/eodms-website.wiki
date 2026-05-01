@@ -51,7 +51,7 @@ Launch QGIS on your computer.
   - Token URL: `https://www.eodms-sgdot.nrcan-rncan.gc.ca/aaa/v1/login`
   - Refresh URL: `https://www.eodms-sgdot.nrcan-rncan.gc.ca/aaa/v1/refresh`
   - Username: _Your EODMS Username_
-  - Password: _Your EODMS Password
+  - Password: _Your EODMS Password_
   - Click **Save**
 
 <img alt="image" src="https://github.com/user-attachments/assets/83dc760e-c798-436b-8777-a057a70615d8" />
