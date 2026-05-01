@@ -34,8 +34,10 @@ QGIS has native support for OGC STAC services. Follow these steps to connect to 
 Launch QGIS on your computer.
 
 ### Step 2: Access the Data Source Manager
-- Go to the **Layer** menu, select **Add Layer**, select **WFS/OGC API - Features Layer**.
 
+<img alt="image" src="https://github.com/user-attachments/assets/a5a322e9-ca41-4b27-b257-a844d235f797" />
+
+- Go to the **Layer** menu, select **Add Layer**, select **WFS/OGC API - Features Layer**.
 - Select **New**
 - Enter the following details:
   - **Name:** EODMS Search Service
