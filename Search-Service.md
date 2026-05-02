@@ -1,10 +1,6 @@
 # EODMS Search Service
 
-The EODMS OGC Search Service is a modern, standards-based search interface launched in 2026 to replace the aging proprietary REST API. This service represents CCMEO's commitment to adopting and championing OGC (Open Geospatial Consortium) standards, ensuring interoperability and accessibility for all users.
-
-## What is the OGC STAC and Features API?
-
-The service implements OGC STAC (SpatioTemporal Asset Catalog) as well as the foundational OGC Features standardS, widely-adopted specifications for searching and discovering geospatial data. For more information, see [OGC STAC Specification](https://stacspec.org/).
+The Search Service allows users to search the EODMS catalog using the [OGC STAC (SpatioTemporal Asset Catalog)](https://stacspec.org/) standard as well as the foundational [OGC API - Features](https://www.ogc.org/standards/stac/) standard, widely-adopted specifications for searching and discovering geospatial data. 
 
 ## Getting Started
 
@@ -28,12 +24,12 @@ You can access the EODMS search service through the Radiant Earth STAC Browser:
 
 ## Using the Search Service in QGIS
 
-QGIS has native support for OGC STAC services. Follow these steps to connect to the EODMS search service:
+QGIS has native support for OGC services. Follow these steps to connect to the EODMS search service:
 
 ### Step 1: Open QGIS
 Launch QGIS on your computer.
 
-### Step 2: Access the Data Source Manager
+### Step 2: Add the OGC Features Connection
 
 <img alt="image" src="https://github.com/user-attachments/assets/a5a322e9-ca41-4b27-b257-a844d235f797" />
 
