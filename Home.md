@@ -27,7 +27,7 @@ NRCan has managed its satellite ground stations and EO data archive through nume
   - Free and open air photos over [Ring of Fire region of Ontario, the Tuktoyuktuk NWT regions, as well as photos over Indigenous Residential Schools are free for digital download](https://www.youtube.com/watch?v=c5Ot2MthlI8).
 - Canada Lands Air Photos
 - [Emergency Flood and Ice-Breakup Maps](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/EGS/) produced by the [Emergency Geomatics Service (EGS) for the Government Operations Centre at Public Safety Canada](https://www.nrcan.gc.ca/science-and-data/science-and-research/natural-hazards/floods-river-ice-break/10660)
-- Advanced Very High Resolution Radiometer (AVHRR) Data: The L1 data acquired from various stations in Canada from 2013 to now is available at (https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/avhrr/). The `L0 HRPT` that was acquired from Prince Albert Satellite Station from 1983 to 2014 is available `s3://noaa-raw`. 
+- Advanced Very High Resolution Radiometer (AVHRR) Data: The L1 data acquired from various stations in Canada from 2013 to now is available at (https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/avhrr/). The `L0 HRPT` that was acquired from Prince Albert Satellite Station from 1983 to 2014 is available at `s3://noaa-raw`. 
 
 ## GC Only 🇨🇦 and Indigenous Peoples 🍃
 
