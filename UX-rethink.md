@@ -1,11 +1,11 @@
 # White Paper: Rethinking Earth Observation Data as a Human Government of Canada service
 
 ## Document Properties
-- Version: 1.0 (Draft)
-- Date: 2026-05-06
-- Author: eodms-sgdot@nrcan-rncan.gc.ca
-- Audience: End users, data/service stakeholders, digital policy shapers/makers
-- Restrictions: None; An effort to [Work in the open by default](https://www.canada.ca/en/government/system/digital-government/government-canada-digital-standards/work-open-default.html)
+- **Version:** 1.0 (Draft)
+- **Date:** 2026-05-06
+- **Author:** eodms-sgdot@nrcan-rncan.gc.ca
+- **Audience:** End users, data/service stakeholders, digital policy shapers/makers
+- **Restrictions:** None; An effort to [Work in the open by default](https://www.canada.ca/en/government/system/digital-government/government-canada-digital-standards/work-open-default.html)
 - Language: English
 
 ## Abstract
@@ -29,10 +29,10 @@ In scope:
 ## Opportunity
 Reframing EODMS as a citizen service enables a platform that is secure, interoperable, and scalable by design. This supports growth in mission data volume, improves continuity across external entry points, and reduces friction for users who start outside EODMS.
 
-## 2. Vision
+## Vision
 Transform EODMS from a legacy portal into a trusted Government of Canada digital service where every person, in English or French, can discover and access Earth Observation data through a reliable, intuitive, and standards-aligned experience.
 
-## 3. Service Principles
+## Service Principles
 (c/o https://design-system.canada.ca/en/)
 - Citizen-first: design around real user tasks and outcomes, not internal system boundaries.
 - Clarity in content and links: use plain language and descriptive link text (avoid vague labels), with key words first for scanability and assistive technologies.
@@ -42,71 +42,71 @@ Transform EODMS from a legacy portal into a trusted Government of Canada digital
 - Interoperable and scalable: support journeys across geo.ca, canada.ca, natural-resources.canada.ca and client tools (for example, QGIS) while scaling for new missions and larger volumes.
 - Measurable service quality: track task completion, comprehension, and confidence alongside operational performance.
 
-## 4. Target Service Model
-### 4.1 End-to-End Service Journey
+## Target Service Model
+### End-to-End Service Journey
 1. Discover: users quickly understand what data exists and whether it meets their need.
 2. Decide: users can compare options, constraints, and expected outputs.
 3. Access: users login once and search/access data with minimal friction.
 4. Use: users receive data and guidance in usable formats.
 5. Support: users can resolve issues through clear self-serve and assisted channels.
 
-### 4.2 Service Building Blocks
+### Service Building Blocks
 - Experience layer: simplified navigation, guided workflows, and task-oriented content.
 - Trust and identity layer: GC Sign In SSO with MFA and strong session controls.
 - Data delivery layer: predictable request handling, transparent status, and notifications.
 - Interoperability layer: standards-based APIs, metadata consistency, and integration patterns for QGIS and geo.ca-aligned discovery flows.
 - Operations layer: service monitoring, incident response, and user support readiness.
 
-## 5. Trust and Access Modernization
-### 5.1 GC Sign In as a Foundational Capability
+## Trust and Access Modernization
+### GC Sign In as a Foundational Capability
 Integrate GC Sign In as an emerging SSO for the Government of Canada to provide secure and familiar sign-in pathways, reduce credential management overhead for EODMS, and strengthen identity assurance.
 
-### 5.2 MFA and Security Outcomes
+### MFA and Security Outcomes
 - Enable MFA according for enhanced security.
 - Support resilient fallback handling for sign-in disruptions.
 
-### 5.3 Privacy and Policy Alignment
+### Privacy and Policy Alignment
 - Review and Minimize collected user information to what is required for EO data access and/or legislation (e.g. Remote Sensing Space Systems Act and/or operating licenses, commercial data licensing)
 - Complete privacy and security review checkpoints prior to full rollout.
 
-## 6. Experience Revamp Priorities
-### 6.1 Discoverability and Comprehension
+## Experience Revamp Priorities
+### Discoverability and Comprehension
 - Use plain-language to explain workflows and data
 - Improve search and filtering by user intent and common scenarios.
 
-### 6.2 Request and Fulfillment Experience
+### Request and Fulfillment Experience
 - Streamline download pathways with fewest decision points.
 - Provide clear download progress, status visibility, and proactive updates.
 
-### 6.3 Support and Confidence
+### Support and Confidence
 - Expand self-service help for common tasks and errors.
 - Define escalation pathways and expected response standards (e.g. chat, email to human support)
 
-### 6.4 Multi-Entry Journey Integration
+### Multi-Entry Journey Integration
 - Ensure users can move seamlessly from external discovery contexts (for example, geo.ca) into EODMS task flows such as a download request bridged through common GC Sign In identity, without logging in more than once.
 - Improve client-tool continuity so data search, preview, and access work smoothly with tools such as QGIS.
 - Standardize session continuity across channels.
 
-## 7. Delivery Strategy
-### 7.1 Phase 1: Foundations
+## Delivery Strategy
+### Phase 1: Foundations
 - Evaluate and converge on technology stack and policy constraints.
 - Document baseline user stories and current pain points to avoid breaking user expectations with the new UX.
 - Prepare GC Sign In integration design and readiness activities.
 - Define interoperability requirements for QGIS and geo.ca entry pathways.
 - Define scale assumptions tied to planned mission growth and data volume forecasts.
 
-### 7.2 Phase 2: Core Service Improvements
+### Phase 2: Core Service Improvements
 - Launch revised navigation, content, and key task flows using demo pages as required.
 - Implement GC Sign In SSO entry point with MFA support including testing of cross-site identity handoff.
 - Add service observability for user and operational outcomes.
 
-### 7.3 Phase 3: Scale and Optimize
+### Phase 3: Scale and Optimize
 - Expand improved flows to broader user cohorts.
 - Refine policies for trust, support, and communications based on evidence.
 - Establish continuous service improvement cycle.
 - Expand integration coverage for additional tools, partner channels, and new mission datasets.
 
-## 9. Success Measures
+## Success Measures
 - Trust and access:
   - Percentage of eligible users adopting GC Sign In.
   - Authentication success and failure trends (e.g. user emailing they can't use GC Sign In and had to revert to legacy EODMS Sign In)
@@ -122,7 +122,7 @@ Integrate GC Sign In as an emerging SSO for the Government of Canada to provide 
   - Support volume for top issues and resolution time.
   - Incident frequency and recovery performance.
 
-## 11. Immediate Next Steps
+## Immediate Next Steps
 - Validate this white paper direction with core stakeholders.
 - Finalize architecture and policy checkpoints for GC Sign In integration.
 - Confirm interoperability roadmap with QGIS and geo.ca stakeholders.
