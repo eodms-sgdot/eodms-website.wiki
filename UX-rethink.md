@@ -11,7 +11,7 @@ In scope:
 - Phased implementation and measurable service outcomes.
 - Consideration of external tools (for example, QGIS) and discovery UX (for example, geo.ca, canada.ca).
 - Expansion readiness for additional datasets and upcoming Earth Observation missions.
-- Ease of maintenance 
+- Ease of maintenance (i.e. small team of civil servants can evolve the code with consultant support)
 
 ## Current Challenges
 - Dependency on aging commercial products, legacy/monolithic architectures, and unsupported technology stacks have all becoming costly and slow to maintain (for example, Google Web Toolkit, proprietary map display, outdated GC web templates).
