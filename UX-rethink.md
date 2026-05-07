@@ -6,7 +6,7 @@
 - **Author:** eodms-sgdot@nrcan-rncan.gc.ca
 - **Audience:** End users, data/service stakeholders, digital policy shapers/makers
 - **Restrictions:** None; An effort to [Work in the open by default](https://www.canada.ca/en/government/system/digital-government/government-canada-digital-standards/work-open-default.html)
-- Language: English
+- Language: English (version française à venir)
 
 ## Abstract
 This white paper aims to update Government of Canada Earth Observation data and services: away an aging system-centered platform to a set of intuitive citizen services. Such a UX will be unobtrusive, stay out of the user's way, while providing the most direct path to desired data. Within this broader transformation, elements like GC Sign In with Multi-Factor Authentication (MFA), integration with client tools (for example, QGIS), and interfaces with adjacent Government of Canada discovery experiences (e.g. geo.ca, canada.ca, NRCan, CSA) as well as public domain UX (or private domain harvesting of catalogs/data using OGC standards).
