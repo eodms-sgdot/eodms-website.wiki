@@ -22,6 +22,12 @@ In scope:
 
 This is not NRCan's first orbit with EO UX :) NRCan's previous "portals" include CEOCat, NAPL Online, and NEODF - with the current EODMS replacing those. EODMS was conceived in 2013, deployed in 2018 and has marched on to today. The next UX should not allow legacy complexity to survive a rewrite.
 
+<img alt="Previous NRCan CEOCat, NEODF, EODMS through the decades" src="https://github.com/user-attachments/assets/39ca5788-d109-4d56-a7c6-01082f4f1c2a" />
+
+###### Figure: Previous NRCan EO portals: CEOCat, NEODF, EODMS through the decades  
+
+
+
 Commercial platforms and national/public EO portals will also be considered as reference points for user expectations around discovery, evaluation, interoperability, and delivery, but it seems clear that no one has a silver bullet.
 
 The challenge for EODMS is clear: the next iteration should not be framed as a simple portal replacement but rather **a set** of services that fulfill core EO tasks, reduces friction, improves interoperability, and uses sustainable technology and content patterns that a small public-sector team can maintain (or replace) over time.
