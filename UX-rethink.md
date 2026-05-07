@@ -1,12 +1,6 @@
 # White Paper: Rethinking Earth Observation Data as a Human Government of Canada service
 
-## Document Properties
-- **Version:** 1.0 (Draft)
-- **Date:** 2026-05-06
-- **Author:** eodms-sgdot@nrcan-rncan.gc.ca
-- **Audience:** End users, data/service stakeholders, digital policy shapers/makers
-- **Restrictions:** None; An effort to [Work in the open by default](https://www.canada.ca/en/government/system/digital-government/government-canada-digital-standards/work-open-default.html)
-- Language: English (version française à venir)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fd5b56ff-e129-49d3-b3bb-d4e77302424d" />
 
 ## Abstract
 This white paper aims to update Government of Canada Earth Observation data and services: away an aging system-centered platform to a set of intuitive citizen services. Such a UX will be unobtrusive, stay out of the user's way, while providing the most direct path to desired data. Within this broader transformation, elements like GC Sign In with Multi-Factor Authentication (MFA), integration with client tools (for example, QGIS), and interfaces with adjacent Government of Canada discovery experiences (e.g. geo.ca, canada.ca, NRCan, CSA) as well as public domain UX (or private domain harvesting of catalogs/data using OGC standards).
@@ -128,3 +122,11 @@ Integrate GC Sign In as an emerging SSO for the Government of Canada to provide 
 - Confirm interoperability roadmap with QGIS and geo.ca stakeholders.
 - Validate scaling assumptions for incoming mission data.
 - Publish baseline user stories, related pain points, and target service outcomes to inform future product deployments.
+
+## Document Properties
+- **Version:** 1.0 (Draft)
+- **Date:** 2026-05-06
+- **Author:** eodms-sgdot@nrcan-rncan.gc.ca
+- **Audience:** End users, data/service stakeholders, digital policy shapers/makers
+- **Restrictions:** None; An effort to [Work in the open by default](https://www.canada.ca/en/government/system/digital-government/government-canada-digital-standards/work-open-default.html)
+- Language: English (version française à venir)
