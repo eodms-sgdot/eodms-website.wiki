@@ -21,6 +21,7 @@ NRCan has managed its satellite ground stations and EO data archive through nume
 - RADARSAT Constellation Missions (RCM): Search and download of image products. 
   - Open Data is tagged with flag, `Public Good = true` which includes all 16-metre resolution products over international land as well as 100-metre over ocean waters.
   - Full resolution imagery can be accessed by [becoming a vetted user](https://www.asc-csa.gc.ca/eng/satellites/radarsat/access-to-data/how-to-become-a-user.asp)
+- [User stories](https://github.com/eodms-sgdot/eodms-website/wiki/User-Stories)
 - [Canada's Near-Real-Time Sentinel Mirror](https://registry.opendata.aws/sentinel-products-ca-mirror/)
 - Search-only of Level-0 RADARSAT-1, RADARSAT-2 acquisitions including footprints and previews.
 - Search and download of RADARSAT-1 Open Data Products, includes direct download links to [Level 1 COGs on AWS Open Dataset Registry](https://registry.opendata.aws/radarsat-1/)
