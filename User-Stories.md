@@ -3,7 +3,7 @@
 ## SIKU Maps
 
 <img alt="SIKU Maps logo" src="https://storage.googleapis.com/images.siku.org/production/Photos/0W8A1888.MOV.14_18_31_00.Still001.webp" height="200" />
-<img height="200" alt="image" src="https://github.com/user-attachments/assets/19fcebbf-4498-4819-89db-74394ea3a7a8" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/0ff3e351-eed9-4609-a61a-7a4d75f77cbe" />
 
 - Organization: [SIKU Maps](https://siku.org/) a project of the [Arctic Eider Society](https://www.arcticeider.com/)
 - App: [SIKU: The Indigenous Knowledge App](https://siku.org/); also available from the iOS/Android app stores
