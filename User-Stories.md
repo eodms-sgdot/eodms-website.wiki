@@ -5,7 +5,7 @@
 ## SIKU Maps
 
 <img alt="SIKU Maps logo" src="https://storage.googleapis.com/images.siku.org/production/Photos/0W8A1888.MOV.14_18_31_00.Still001.webp" width="350" />
-<img width="350" height="1354" alt="image" src="https://github.com/user-attachments/assets/36068c09-f749-4efc-9b12-828443004d15" />
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/36068c09-f749-4efc-9b12-828443004d15" />
 
 - Organization: [SIKU Maps](https://sikumaps.com/)
 - App: [SIKU: The Indigenous Knowledge App](https://sikumaps.com/)
