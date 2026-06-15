@@ -8,8 +8,9 @@
 
 - Organization: [SIKU Maps](https://sikumaps.com/)
 - App: [SIKU: The Indigenous Knowledge App](https://sikumaps.com/)
-- Fully automated search, ordering, and retrieval using `eodms-py`; no website usage.
-- Recent RCM imagery to support marine and sea-ice awareness in northern waters.
-- Fast area/time filtering so teams can act during changing conditions.
-- Clear visibility on which RCM products are open data versus vetted-user only.
-- Dependable machine-to-machine delivery paths so data can be staged into SIKU workflows.
+- SIKU runs a fully automated machine-to-machine workflow with `eodms-py` for search, ordering, and retrieval, with no website usage.
+- This RCM pipeline through EODMS has been stable for many years and supports broad operational use.
+- User feedback indicates strong value from radar imagery for marine and sea-ice awareness and decision-making in northern waters.
+- Logging tracks what imagery users request and where usage occurs, confirming extensive adoption across the North.
+- In FY 2024-2025, SIKU served more than 44.7 million tile requests; radar (RCM and Sentinel-1) was the top layer at over 20.3 million, followed by Sentinel-2 at 19.4 million.
+- 2025 radar usage remains active, reinforcing the need for fast area/time filtering, clear open-data versus vetted-user visibility, and dependable delivery paths into SIKU workflows.
