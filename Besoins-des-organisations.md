@@ -1,9 +1,5 @@
 [english](https://github.com/eodms-sgdot/eodms-website/wiki/User-Stories)
 
-# Histoires d'utilisateurs
-
-Cette page presente les besoins de chaque organisation a l'egard d'EODMS.
-
 ## SIKU Maps
 
 <img alt="SIKU Maps logo" src="https://storage.googleapis.com/images.siku.org/production/Photos/0W8A1888.MOV.14_18_31_00.Still001.webp" width="350" />
