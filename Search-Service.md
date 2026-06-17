@@ -48,7 +48,7 @@ Launch QGIS on your computer.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2be17614-b65f-4bc4-85e2-a57b0a8651f9" />
 
-### Step 2.5: Provide username and password (Optional)
+### Provide username and password (Optional)
 
 - (Optional) Under Authentication, click "+"
   - **Name:** EODMS AAA Service
