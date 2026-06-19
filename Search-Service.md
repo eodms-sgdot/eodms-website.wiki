@@ -31,7 +31,7 @@ Launch QGIS on your computer.
 
 ### Step 2: Add the OGC Features Connection
 
-<img alt="image" src="https://github.com/user-attachments/assets/a5a322e9-ca41-4b27-b257-a844d235f797" />
+<img width="812" height="475" alt="image" src="https://github.com/user-attachments/assets/dad71ea5-36e4-4e2b-a6d3-e8fb02ff462b" />
 
 - Go to the **Layer** menu, select **Add Layer**, select **WFS/OGC API - Features Layer**.
 - Select **New**
@@ -40,6 +40,16 @@ Launch QGIS on your computer.
   - **URL:** `www.eodms-sgdot.nrcan-rncan.gc.ca/search`
 - Set feature limit to **100 features per page** for optimal performance
 - Maximum recommended limit: **500 features** to avoid timeouts and performance degradation
+
+### Step 3: Browse and Select Data
+- Click **Connect**
+- Browse available collections
+- Click and drag datasets into your map to add them to your project
+
+<img alt="image" src="https://github.com/user-attachments/assets/2be17614-b65f-4bc4-85e2-a57b0a8651f9" />
+
+### Provide username and password (Optional)
+
 - (Optional) Under Authentication, click "+"
   - **Name:** EODMS AAA Service
   - Change **API Header** to **OAuth2 authentication**
@@ -54,12 +64,7 @@ Launch QGIS on your computer.
 
 - Click **OK**
 
-### Step 3: Browse and Select Data
-- Click **Connect**
-- Browse available collections
-- Click and drag datasets into your map to add them to your project
 
-<img alt="image" src="https://github.com/user-attachments/assets/2be17614-b65f-4bc4-85e2-a57b0a8651f9" />
 
 
 ## Support
