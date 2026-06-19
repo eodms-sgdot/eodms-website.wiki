@@ -1,6 +1,6 @@
 [english](https://github.com/eodms-sgdot/eodms-website/wiki/User-Stories)
 
-## SIKU Maps
+## [SIKU Maps](https://siku.org/)
 
 <img alt="SIKU Maps logo" src="https://storage.googleapis.com/images.siku.org/production/Photos/0W8A1888.MOV.14_18_31_00.Still001.webp" width="350" />
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/ad155518-6bff-4edb-bd65-2c8fed9de483" />
@@ -14,11 +14,11 @@
 - En 2025-2026, SIKU a servi plus de 45 millions de tuiles de carte demandees, dont plus de 24 millions pour la couche radar (S1 et MCR), et plus de 16 millions pour Sentinel-2.
 - L'usage radar se poursuit en 2025, ce qui renforce le besoin d'un filtrage rapide zone/periode, d'une visibilite claire donnees ouvertes versus acces approuve, et de parcours de livraison fiables vers les flux SIKU.
 
-## [driftnoise.com](driftnoise.com)
+## [driftnoise.com](https://driftnoise.com/)
 
 <img alt="" src="https://driftnoise.com/images/start-carousel/icysea_radarupdates_reaching_ice_jakob_buenger.webp" width="350">
 
-- Organisation : [driftnoise.com](https://driftnoise.com)
+- Organisation : [https://driftnoise.com/](https://driftnoise.com)
 - Application : [IcySea](https://icysea.app/) affiche des informations sur les glaces quasi en temps reel pour des usages operationnels dans les regions polaires.
 - Flux : Integration operationnelle de MCR via l'API EODMS.
 - Retroaction : Tres positive depuis le passage de l'ancienne API de commande vers la nouvelle API ([eodms-py](https://github.com/eodms-sgdot/eodms-py)).
