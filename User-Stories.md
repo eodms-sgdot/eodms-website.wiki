@@ -14,7 +14,7 @@
 - In FY 2025-2026, SIKU served over 45 million map tiles requested, of which more than 24 million are for the radar map layer (S1 and RCM), and more than 16 million for Sentinel-2.
 - 2025 radar usage remains active, reinforcing the need for fast area/time filtering, clear open-data versus vetted-user visibility, and dependable delivery paths into SIKU workflows.
 
-## driftnoise.com
+## [driftnoise.com](driftnoise.com)
 
 <img alt="" src="https://driftnoise.com/images/start-carousel/icysea_radarupdates_reaching_ice_jakob_buenger.webp" width="350">
 
