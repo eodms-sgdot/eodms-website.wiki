@@ -235,7 +235,7 @@ When your order is ready, you will receive an email from EODMS with the subject 
 
 ## How do I bulk-download files without having to click one-by-one in my browser
 
-The best option for bulk downloads is the https://github.com/eodms-sgdot/eodms-cli tool. 
+The best option for bulk downloads is the https://github.com/eodms-sgdot/eodms-cli tool using the command `eodms_cli.py download --cart-url https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/carts/XXX`
 
 Alternatively, you may use `wget` utility available on Windows and Mac/Linux. Use a trailing '/' at the end of the url directory:
 

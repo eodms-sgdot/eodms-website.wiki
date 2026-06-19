@@ -166,7 +166,7 @@ Lorsque votre commande est prête, vous recevrez un e-mail de l'EODMS avec pour 
 
 ## Comment puis-je télécharger en masse des fichiers sans avoir à cliquer un par un dans mon navigateur ?
 
-La meilleure option pour les téléchargements en masse est l'outil https://github.com/eodms-sgdot/eodms-cli.
+La meilleure option pour les téléchargements en masse est l'outil https://github.com/eodms-sgdot/eodms-cli en utilisant la commande `eodms_cli.py download --cart-url https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/carts/XXX`.
 
 Alternativement, vous pouvez utiliser l'utilitaire `wget` disponible sur Windows et Mac/Linux. Utilisez un '/' à la fin de l'URL du répertoire :
 
