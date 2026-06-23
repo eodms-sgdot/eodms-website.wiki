@@ -26,7 +26,7 @@
 
 > "We run the sea ice information webapp IcySea for ships in the Arctic and Antarctic. One of our data layers is a map overlay of RCM imagery. Especially for Canadian and Arctic waters, RCM is a vital source of SAR data to our users, including the Canadian Coast Guard. To provide this service, we regularly search for new RCM imagery through your API and download anything new immediately. By doing that, outages make themselves known very fast, and the average age of SAR information in the Arctic deteriorates quickly. In those cases, we try to find the cause of the issue and inform users when required. Inside our team there was very positive feedback for the recent change away from the old ordering system towards the new API that allows us to explore and download data more quickly."
 
-## NOAA [NESDIS STAR](https://www.star.nesdis.noaa.gov/star/index.php)
+## [NOAA NESDIS STAR Water Surface Conditions](https://www.star.nesdis.noaa.gov/socd/mecb/sar/index.php)
 
 <img height="350" alt="noaa2" src="https://github.com/user-attachments/assets/79847def-b210-4f9a-8624-f8ac2a9acbb9" />
 <img height="350" alt="noaa1" src="https://github.com/user-attachments/assets/8926b397-c063-4ed5-ba40-d5bee5797dd2" />
@@ -35,4 +35,4 @@
 - S'appuie fortement sur les donnees MCR en temps quasi reel pour calculer les vitesses du vent a la surface de l'ocean a haute resolution, les vitesses du vent des cyclones tropicaux et la classification de la glace de mer/lacustre.
 - Flux : Integration operationnelle via les API EODMS.
 - Impact : Entre juin 2025 et juin 2026, STAR a traite plus de 168 000 images MCR pour soutenir une variete d'utilisateurs operationnels, notamment la Division nationale des glaces, la National Weather Service, le Alaska Sea Ice Program, l'Alaska Weather Service et le NOAA/NWS Ocean Prediction Center.
-- Retroaction : La fine resolution de MCR et sa couverture etendue fournissent des informations precieuses sur les vents des fentes, les profils radiaux des vents des cyclones tropicaux et l'emplacement et le caractere de la lisiere des glaces de mer indisponible aupres d'aucun autre capteur.
+- Retroaction : La fine resolution de MCR et sa couverture etendue fournissent des informations precieuses sur les [vents des fentes](https://www.star.nesdis.noaa.gov/socd/mecb/sar/sarwinds_rcm_rs2.php), les [profils radiaux des vents des cyclones tropicaux](https://www.star.nesdis.noaa.gov/socd/mecb/sar/sarwinds_tropical.php?year=latest) et l'emplacement et le caractere de la lisiere des glaces de mer indisponible aupres d'aucun autre capteur.
