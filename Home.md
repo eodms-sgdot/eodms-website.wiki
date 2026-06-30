@@ -18,27 +18,29 @@ NRCan has managed its satellite ground stations and EO data archive through nume
 
 ## Public
 
-- RADARSAT Constellation Missions (RCM): Search and download of image products. 
-  - Open Data is tagged with flag, `Public Good = true` which includes all 16-metre resolution products over international land as well as 100-metre over ocean waters.
-  - Full resolution imagery can be accessed by [becoming a vetted user](https://www.asc-csa.gc.ca/eng/satellites/radarsat/access-to-data/how-to-become-a-user.asp)
-- [User stories](https://github.com/eodms-sgdot/eodms-website/wiki/User-Stories)
+- Search across all missions and collections via the [website](https://www.eodms-sgdot.nrcan-rncan.gc.ca/), [QGIS](https://github.com/eodms-sgdot/eodms-website/wiki/Search-Service#using-the-search-service-in-qgis), [STAC Browser](https://radiantearth.github.io/stac-browser/#/external/www.eodms-sgdot.nrcan-rncan.gc.ca/search), or [CLI](https://github.com/eodms-sgdot/eodms-cli).
+- Download data from the [website](https://www.eodms-sgdot.nrcan-rncan.gc.ca/), [CLI](https://github.com/eodms-sgdot/eodms-cli) or [eodms-py](https://github.com/eodms-sgdot/eodms-py).
+- RADARSAT Constellation Mission (RCM): Search and download imagery products.
+  - Open data products include all 16-metre resolution products over international land, as well as 100-metre products over ocean waters.
+  - Full-resolution imagery is available to [vetted users](https://www.asc-csa.gc.ca/eng/satellites/radarsat/access-to-data/how-to-become-a-user.asp).
 - [Canada's Near-Real-Time Sentinel Mirror](https://registry.opendata.aws/sentinel-products-ca-mirror/)
-- Search-only of Level-0 RADARSAT-1, RADARSAT-2 acquisitions including footprints and previews.
-- Search and download of RADARSAT-1 Open Data Products, includes direct download links to [Level 1 COGs on AWS Open Dataset Registry](https://registry.opendata.aws/radarsat-1/)
+- Search Level-0 RADARSAT-1 and RADARSAT-2 acquisitions, including footprints and previews.
+- Search and download RADARSAT-1 Open Data Products, or generate Level-1 products through the [RADARSAT-1 processing service](https://github.com/eodms-sgdot/radarsat-notebooks/blob/main/examples/radarsat1_l1_processing.ipynb).
 - [National Air Photo Library (NAPL)](https://www.nrcan.gc.ca/earth-sciences/geomatics/satellite-imagery-air-photos/9265):
-  - Search and payment order submission to order desk
-  - Free and open air photos over [Ring of Fire region of Ontario, the Tuktoyuktuk NWT regions, as well as photos over Indigenous Residential Schools are free for digital download](https://www.youtube.com/watch?v=c5Ot2MthlI8).
-- Canada Lands Air Photos
-- [Emergency Flood and Ice-Breakup Maps](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/EGS/) produced by the [Emergency Geomatics Service (EGS) for the Government Operations Centre at Public Safety Canada](https://www.nrcan.gc.ca/science-and-data/science-and-research/natural-hazards/floods-river-ice-break/10660)
-- Advanced Very High Resolution Radiometer (AVHRR) Data: The L1 data acquired from various stations in Canada from 2013 to now is available at (https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/avhrr/). The `L0 HRPT` that was acquired from Prince Albert Satellite Station from 1983 to 2014 is available at `s3://noaa-raw`. 
+  - Search the collection and submit payment orders to the order desk.
+  - Free digital air photos are available for the [Ring of Fire region of Ontario, the Tuktoyuktuk NWT regions, and Indigenous Residential Schools](https://www.youtube.com/watch?v=c5Ot2MthlI8).
+- Canada Lands air photos.
+- [Emergency Flood and Ice-Breakup Maps](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/EGS/), produced by the [Emergency Geomatics Service (EGS) for the Government Operations Centre at Public Safety Canada](https://www.nrcan.gc.ca/science-and-data/science-and-research/natural-hazards/floods-river-ice-break/10660).
+- Advanced Very High Resolution Radiometer (AVHRR) data: L1 data acquired from stations across Canada from 2013 to the present is available at https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/avhrr/. `L0 HRPT` data acquired from the Prince Albert Satellite Station from 1983 to 2014 is available at `s3://noaa-raw`.
 
 ## GC Only 🇨🇦 and Indigenous Peoples 🍃
 
-- Imagery acquired from the [NMSO4️⃣EO](https://github.com/eodms-sgdot/eodms-website/wiki/NMSO4EO)
+- Imagery acquired through [NMSO4️⃣EO](https://github.com/eodms-sgdot/eodms-website/wiki/NMSO4EO).
 
 ## GC Only 🇨🇦
 
-- RCM and RADARSAT-2 image products ordered by Government of Canada. Email EODMS username from your Government of Canada email address to [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca). This will also provide access to ALOS-2 mirror products. Email EODMS username from your Government of Canada email address to the [EODMS Mailbox](mailto:eodms-sgdot@nrcan-rncan.gc.ca)
+- Access RCM and RADARSAT-2 imagery ordered by the Government of Canada by emailing your EODMS username from your Government of Canada email address to [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca).
+- The same process also provides access to ALOS-2 mirror products through the [EODMS Mailbox](mailto:eodms-sgdot@nrcan-rncan.gc.ca).
 ---
 
 # SGDOT
@@ -57,24 +59,26 @@ RNCan gère ses archives de données de stations satellitaires au sol, en parten
 
 ## Publique
 
-- Missions de la Constellation RADARSAT (MCR) : Recherche et téléchargement d'images.
- - Les données ouvertes sont affichées avec « Bien public = vrai » ce qui inclut tous les produits avec une résolution de 16 mètres couvrant les terres internationales ainsi que les images de 100 mètres au-dessus des océans.
- - Les images en pleine résolution sont accessibles en [devenant un utilisateur approuvé](https://www.asc-csa.gc.ca/fra/satellites/radarsat/acces-aux-donnees/comment-devenir-utilisateur.asp)
+- Rechercher dans l'ensemble des missions et des collections via le [site Web](https://www.eodms-sgdot.nrcan-rncan.gc.ca/), [QGIS](https://github.com/eodms-sgdot/eodms-website/wiki/Search-Service#using-the-search-service-in-qgis), le [navigateur STAC](https://radiantearth.github.io/stac-browser/#/external/www.eodms-sgdot.nrcan-rncan.gc.ca/search), ou la [CLI](https://github.com/eodms-sgdot/eodms-cli).
+- Télécharger les données depuis le [site Web](https://www.eodms-sgdot.nrcan-rncan.gc.ca/), la [CLI](https://github.com/eodms-sgdot/eodms-cli) ou [eodms-py](https://github.com/eodms-sgdot/eodms-py).
+- Mission de la Constellation RADARSAT (MCR) : rechercher et télécharger des produits d'imagerie.
+ - Les produits de données ouvertes comprennent tous les produits de 16 mètres de résolution au-dessus des terres internationales, ainsi que les produits de 100 mètres au-dessus des eaux océaniques.
+ - Les images en pleine résolution sont accessibles aux [utilisateurs approuvés](https://www.asc-csa.gc.ca/fra/satellites/radarsat/acces-aux-donnees/comment-devenir-utilisateur.asp).
 - [Miroir Sentinel en temps quasi réel du Canada](https://registry.opendata.aws/sentinel-products-ca-mirror/)
-- Recherche uniquement des acquisitions RADARSAT-1 et RADARSAT-2 de niveau 0, y compris les empreintes et les aperçus.
-- Recherche et téléchargement des produits de données ouvertes RADARSAT-1, comprend un lien vers [les COG de niveau 1 sur AWS](https://registry.opendata.aws/radarsat-1/)
+- Rechercher les acquisitions RADARSAT-1 et RADARSAT-2 de niveau 0, y compris les empreintes et les aperçus.
+- Rechercher et télécharger les produits de données ouvertes RADARSAT-1, ou générer des produits de niveau 1 à l'aide du [service de traitement RADARSAT-1](https://github.com/eodms-sgdot/radarsat-notebooks/blob/main/examples/radarsat1_l1_processing.ipynb).
 - [Photothèque nationale de l'air (NAPL)](https://www.rncan.gc.ca/earth-sciences/geomatics/satellite-imagery-air-photos/9265) :
- - Recherche et soumission des ordres de paiement au bureau des commandes NAPL
- - Des photos gratuites et ouvertes de [la région du Cercle de feu de l'Ontario, les régions de Tuktoyuktuk des Territoires du Nord-Ouest, ainsi que des photos des pensionnats autochtones peuvent être téléchargées gratuitement](https://www.youtube.com/watch?v=c5Ot2MthlI8).
-- [Photos aériennes des Terres du Canada]
-- [Cartes d'urgence des inondations et des débâcles de glace](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/EGS/) produites par le [Service géomatique d'urgence (EGS) pour le Centre des opérations du gouvernement à Sécurité publique Canada](https://www.rncan.gc.ca/science-and-data/science-and-research/natural-hazards/floods-river-ice-break/10660)
-- [Données du radiomètre avancé à très haute résolution (AVHRR)](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/avhrr/) de la NOAA livrées par Environnement Canada
+ - Rechercher dans la collection et soumettre les ordres de paiement au bureau des commandes NAPL.
+ - Des photos aériennes numériques gratuites sont offertes pour [la région du Cercle de feu de l'Ontario, les régions de Tuktoyuktuk dans les Territoires du Nord-Ouest et les pensionnats autochtones](https://www.youtube.com/watch?v=c5Ot2MthlI8).
+- Photos aériennes des Terres du Canada.
+- [Cartes d'urgence des inondations et des débâcles de glace](https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/EGS/), produites par le [Service géomatique d'urgence (EGS) pour le Centre des opérations du gouvernement à Sécurité publique Canada](https://www.rncan.gc.ca/science-and-data/science-and-research/natural-hazards/floods-river-ice-break/10660).
+- Données du radiomètre avancé à très haute résolution (AVHRR) : les données L1 acquises par différentes stations au Canada de 2013 à aujourd'hui sont disponibles à https://data.eodms-sgdot.nrcan-rncan.gc.ca/public/avhrr/. Les données `L0 HRPT` acquises à la station satellitaire de Prince Albert de 1983 à 2014 sont disponibles à `s3://noaa-raw`.
 
 ## GC 🇨🇦 et peuples autochtones 🍃, uniquement
 
-- Images acquises auprès du [NMSO4️⃣EO](https://github.com/eodms-sgdot/eodms-website/wiki/NMSO4EO)
+- Images acquises par l'entremise du [NMSO4️⃣EO](https://github.com/eodms-sgdot/eodms-website/wiki/NMSO4EO).
 
 ## GC uniquement 🇨🇦
 
-- Produits d'images RADARSAT-2 et MCR commandés par le gouvernement du Canada. Envoyez le nom d'utilisateur SGDOT à partir de votre adresse électronique du gouvernement du Canada à [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca)
-- Produits miroir ALOS-2. Envoyez le nom d'utilisateur SGDOT à partir de votre adresse électronique du gouvernement du Canada à [EODMS-SGDOT](mailto:eodms-sgdot@nrcan-rncan.gc.ca)
+- Pour accéder aux produits d'imagerie RADARSAT-2 et MCR commandés par le gouvernement du Canada, envoyez votre nom d'utilisateur SGDOT à partir de votre adresse électronique du gouvernement du Canada à [R-SAT (ASC/CSA)](mailto:r-sat@asc-csa.gc.ca).
+- La même démarche permet aussi d'obtenir l'accès aux produits miroir ALOS-2 par l'entremise de la [boîte aux lettres EODMS-SGDOT](mailto:eodms-sgdot@nrcan-rncan.gc.ca).
