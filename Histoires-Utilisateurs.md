@@ -18,7 +18,7 @@
 
 <img alt="" src="https://driftnoise.com/images/start-carousel/icysea_radarupdates_reaching_ice_jakob_buenger.webp" width="350">
 
-- Organisation : [https://driftnoise.com/](https://driftnoise.com)
+- Organisation : [https://driftnoise.com/](https://driftnoise.com) (Allemagne)
 - Application : [IcySea](https://icysea.app/) affiche des informations sur les glaces quasi en temps reel pour des usages operationnels dans les regions polaires.
 - Flux : Integration operationnelle de MCR via l'API EODMS.
 - Retroaction : Tres positive depuis le passage de l'ancienne API de commande vers la nouvelle API ([eodms-py](https://github.com/eodms-sgdot/eodms-py)).

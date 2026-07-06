@@ -18,7 +18,7 @@
 
 <img alt="" src="https://driftnoise.com/images/start-carousel/icysea_radarupdates_reaching_ice_jakob_buenger.webp" width="350">
 
-- Organization: [driftnoise.com](https://driftnoise.com)
+- Organization: [driftnoise.com](https://driftnoise.com) (Germany)
 - App: [IcySea](https://icysea.app/) display near-real time ice relevant information for operational purposes in the polar regions.
 - Workflow: Operational RCM integration through the EODMS API.
 - Feedback: Strongly positive on the move to the new API ([eodms-py](https://github.com/eodms-sgdot/eodms-py)).
