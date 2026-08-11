@@ -19,6 +19,8 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 |<img title="Satellogic" src="https://hs-26862913.f.hubspotemail-eu1.net/hub/26862913/hubfs/Satellogic%20-%20with%20background%20-%20newsletter-Jul-24-2023-09-17-46-8834-PM.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292737)|Multi-spectral|Nusat [sample: `/nrcan/nusat/nusat/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/nrcan/nusat/nusat/)|
 |<img title="Wyvern Space" src="https://cdn.prod.website-files.com/69403d531a97ab3d1e6f464a/69779091c8ca60756b291aa2_Wyvern_Logo_Wordmark_White.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292348-ACM157726209-1)|Hyperspectral|[Dragonette](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/wyvern/wyvern/)|
 |<img title="Airbus" src="https://intelligence.airbus.com/_next/static/media/logo-white.fe97b2d9.svg" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292354)|Optical|Pléiades Neo Constellation, Pléiades Constellation, TSX-1 satellite, TDX-1 satellite, PAZ satellite|
+|<img title="Earth Daily" src="https://earthdaily.com/hs-fs/hubfs/3.%20Logos%20all/EarthDaily%20Logos/EDA_logo_gradient-white.png?width=500&height=236&name=EDA_logo_gradient-white.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2451158)|Multispectral|VNIR|
+
 
 > [!NOTE]
 > Federal employees should confirm they are on GC network before clicking the pricing/agreement link. Select the myKey option to login for the first time. After that, click the pricing/agreement a second time, and observe the excel/pdf agreement/pricing document automatically downloads in your browser. 
