@@ -44,6 +44,9 @@ Imagery already purchased by the Government of Canada is available for free down
 For Government of Canada employees who have received a delivery notification from a provider, imagery can be retrieved from the [Data Delivery Web Directory (`https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/`)](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), entering your EODMS username and password, and navigating to the appropriate department folder e.g. `../nrcan/`, then to the satellite-sensor subfolder e.g. `/lg/lg/`.
 
 > [!NOTE]
+> The Data Delivery Web Directory is reserved for federal employees. **Indigenous Peoples** access to NMSO4EO is permitted through the website.
+
+> [!NOTE]
 > ### Loaded vs. Unloaded Deliveries
 > **Loaded**: Data for which EODMS has a loader built (e.g., WorldView-3, GeoEye) are ingested into the EODMS catalog, are deleted from the `Data Delivery Web Directory` after 15 days, and can be [searched and ordered](https://github.com/eodms-sgdot/eodms-website/wiki/FAQ/) normally through EODMS thereafter. 
 >
@@ -86,6 +89,9 @@ Les images déjà achetées sont disponibles en téléchargement gratuit pour to
 3. Envoyez leur nom d'utilisateur à [eodms-sgdot@nrcan-rncan.gc.ca](mailto:eodms-sgdot@nrcan-rncan.gc.ca). Les employés fédéraux doivent copier le [contact du département](https://www.gcpedia.gc.ca/wiki/Earth_Observation_Data_Management_System_(EODMS)#nmso).
 
 Pour les employés du gouvernement du Canada qui ont reçu une notification de livraison d'un fournisseur, les images peuvent être récupérées à partir de [https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/), en naviguant vers le dossier approprié du département.
+
+> [!NOTE]
+> Le répertoire Web de livraison des données est réservé aux employés fédéraux. L’accès des peuples autochtones au NMSO4EO est permis par l’intermédiaire du site Web.
 
 # Partage
 
