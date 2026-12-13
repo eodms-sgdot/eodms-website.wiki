@@ -30,7 +30,11 @@ Click thumbnails to show on map, click link for full metadata, switch between th
 
 https://github.com/user-attachments/assets/f8a26574-864b-41e4-b069-2a024dd19f5c
 
+### Downloads
 
+Submit download requests from the results list or the map. Check download status from the download panel including refresh.
+
+https://github.com/user-attachments/assets/821dd130-6331-49b3-8a18-d0a23851dae6
 
 
 
