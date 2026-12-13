@@ -2,6 +2,12 @@
 
 <img alt="login" src="https://github.com/user-attachments/assets/74f2baab-8950-4140-a693-8209dfcab596" />
 
+### Preference
+
+Change your base map, language, dark/light mode, address provider, and thumbnail opacity 
+
+<img alt="preferences" src="https://github.com/user-attachments/assets/6a088938-7b7a-4c1b-9486-dd1204c61ee3" />
+
 ### Search
 
 #### Time
