@@ -26,7 +26,9 @@ Draw by right-clicking on map to drop a point, draw a rectangle, draw a polygon 
 
 ### Results
 
-https://github.com/user-attachments/assets/77ab8927-ee73-4a45-89e6-a0f8294ece24
+Click thumbnails to show on map, switch between thumbnail and table view, click link for full metadata, and toggle between points and footprints
+
+https://github.com/user-attachments/assets/cf50981e-0dad-4a79-bed1-ffcd66d12f0e
 
 
 
