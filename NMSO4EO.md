@@ -8,7 +8,7 @@ The NMSO4EO is a diverse collection of non-competitive supply arrangements to pr
 
 |Provider|Offer (GC Network)|Products|Samples|
 | -------|-----|--------|----------|
-|<img title="SI Imaging Services" src="https://si-imaging.com/theme/responsive_SIIS/include/img/ftop_logo.svg" width="200"><br>|[Agreement](https://sosa.canadabuys.canada.ca/CW2294642)|Optical|[Kompsat-3](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/k3/k3)|
+|<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.fB3IAG0lXFU0Ro9PvDhAewAAAA%3Fr%3D0%26pid%3DApi&f=1&ipt=b5c03d36e519cd49f9412a4bcd395ecc70ec298831a0a744aa8b90a4b9ae5f99&ipo=images" width="200" />|[Agreement](https://sosa.canadabuys.canada.ca/CW2294642)|Optical|[Kompsat-3](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/k3/k3)|
 |<img title="ICEYE" src="https://github.com/eodms-sgdot/eodms-website/assets/103065262/66223aa5-4dfe-4aab-b039-9cd9d7111ddf" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2292786)|SAR|[ICEYE sample: `/dnd/iceye/sar/`](https://data.eodms-sgdot.nrcan-rncan.gc.ca/goc/dnd/iceye/sar/)|
 |<img title="GHGSat" src="https://sky-brokers.com/wp-content/uploads/2022/03/GHGSat-logo.webp" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2294101) | Atmospheric Methane Abundance, Emission Rate<br>Subscriptions ✅|GHGSat-C|
 |<img title="Pixxel Space Technologies" src="https://cdn.prod.website-files.com/602ca6bcbe64eee6c15a1b47/611623bf22a2a549a1443716_Light%20logo%402x-p-500.png" width="200">|[Agreement](https://sosa.canadabuys.canada.ca/CW2294132)|Hyperspectral|Firefly, Honeybee|
