@@ -26,9 +26,14 @@ Draw by right-clicking on map to drop a point, draw a rectangle, draw a polygon 
 
 ### Results
 
-Click thumbnails to show on map, switch between thumbnail and table view, click link for full metadata, and toggle between points and footprints
+Click thumbnails to show on map, click link for full metadata, switch between thumbnail and table view, click next for more results until all are loaded, toggle between points and footprints, and export results as CSV or geojson.
 
-https://github.com/user-attachments/assets/cf50981e-0dad-4a79-bed1-ffcd66d12f0e
+https://github.com/user-attachments/assets/f8a26574-864b-41e4-b069-2a024dd19f5c
+
+
+
+
+
 
 
 
