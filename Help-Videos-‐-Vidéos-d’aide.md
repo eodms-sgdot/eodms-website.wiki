@@ -46,7 +46,11 @@ Soumettez des demandes de téléchargement à partir de la liste des résultats 
 
 https://github.com/user-attachments/assets/821dd130-6331-49b3-8a18-d0a23851dae6
 
-### Processing
+### Processing / Traitement
+
+Process imagery by selecting the processing icon, choosing a processor, follow the instruction in the inputs section (e.g. Add non-ScanSAR Radarsat-1-Raw to your cart), and clicking submit.
+
+Traitez les images en sélectionnant l'icône de traitement, puis choisissez un processeur. Suivez les instructions de la section des entrées (p. ex., ajoutez des données Radarsat-1 brutes autres que ScanSAR à votre panier), puis cliquez sur Soumettre.
 
 https://github.com/user-attachments/assets/ef9fdf7c-fa5b-4e9e-b7f3-596be3a70bb7
 
